@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Voegt vier NRC-rubrieksfeeds samen tot één ontdubbelde RSS-feed.
+"""Voegt zes NRC-feeds samen tot één ontdubbelde RSS-feed.
 
-Haalt de feeds van Binnenland, Buitenland, Economie en Den Haag op,
-ontdubbelt op guid, en schrijft het resultaat naar docs/feed.xml.
+Haalt de feeds van Binnenland, Buitenland, Economie, Den Haag, de
+voorpagina (alleen categorie "Vandaag") en Beste van NRC op, ontdubbelt op guid, en schrijft het resultaat naar docs/feed.xml.
 Eerder-gezien tijdstippen worden onthouden in seen.json zodat
 publicatiedatums stabiel blijven.
 """
