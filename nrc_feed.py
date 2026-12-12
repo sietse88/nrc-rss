@@ -3,8 +3,8 @@
 
 Haalt de feeds van Binnenland, Buitenland, Economie, Den Haag, de
 voorpagina (alleen categorie "Vandaag") en Beste van NRC op, ontdubbelt op guid, en schrijft het resultaat naar docs/feed.xml.
-Eerder-gezien tijdstippen worden onthouden in seen.json zodat
-publicatiedatums stabiel blijven.
+Elk artikel staat in archive.json, met de publicatiedatum van de eerste
+keer dat we het zagen, zodat publicatiedatums stabiel blijven.
 """
 
 import json
@@ -31,8 +31,6 @@ FEEDS = [
 
 USER_AGENT = "nrc-rss/1.0 (github.com/sietse88/nrc-rss)"
 OUTPUT = Path("docs/feed.xml")
-SEEN_FILE = Path("seen.json")
-SEEN_RETENTION_DAYS = 14
 REQUEST_PAUSE = 0.5
 
 # Archief: de feed bevat alle artikelen van de afgelopen FEED_DAYS dagen, niet
@@ -86,22 +84,6 @@ def parse_items(root, section, only_category=None):
             "categories": {section},
         })
     return items
-
-
-def load_seen():
-    if not SEEN_FILE.exists():
-        return {}
-    try:
-        return json.loads(SEEN_FILE.read_text(encoding="utf-8"))
-    except json.JSONDecodeError:
-        return {}
-
-
-def save_seen(seen):
-    SEEN_FILE.write_text(
-        json.dumps(seen, indent=2, sort_keys=True, ensure_ascii=False),
-        encoding="utf-8",
-    )
 
 
 def load_archive():
@@ -191,7 +173,6 @@ def build_rss(items, now):
 
 def main():
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    seen = load_seen()
     archive = load_archive()
     now = datetime.now(timezone.utc)
     now_str = format_datetime(now)
@@ -220,20 +201,15 @@ def main():
         return 1
 
     # Publicatiedatum blijft die van de eerste keer dat we het artikel zagen:
-    # uit het archief, anders uit seen.json (artikelen van voor het archief),
-    # anders de datum die NRC nu meegeeft.
+    # uit het archief, anders de datum die NRC nu meegeeft.
     for guid, it in merged.items():
         oud = archive.get(guid)
         if oud:
             it["pubDate"] = oud["pubDate"]
             eerst_gezien = oud["seen"]
-        elif guid in seen:
-            it["pubDate"] = seen[guid]["first"]
-            eerst_gezien = now_str
         else:
             eerst_gezien = now_str
 
-        seen[guid] = {"first": it["pubDate"], "last": now_str}
         archive[guid] = {
             "title": it["title"],
             "link": it["link"],
@@ -245,14 +221,14 @@ def main():
             "last": now_str,
         }
 
-    cutoff = now - timedelta(days=SEEN_RETENTION_DAYS)
-    seen = {g: v for g, v in seen.items() if is_recent(v["last"], cutoff)}
-    save_seen(seen)
-
     # Artikelen gaan 30 dagen na de eerste keer zien uit het archief. Wat deze
-    # run niet bij de bron stond, blijft dus gewoon in de feed staan.
+    # run niet bij de bron stond, blijft dus gewoon in de feed staan. Wat nog
+    # wel bij de bron staat (zoals oudere stukken in Beste van NRC), blijft in
+    # het archief, zodat de publicatiedatum bewaard blijft. Dat deed seen.json
+    # vroeger.
     feed_cutoff = now - timedelta(days=FEED_DAYS)
-    archive = {g: v for g, v in archive.items() if is_recent(v["seen"], feed_cutoff)}
+    archive = {g: v for g, v in archive.items()
+               if is_recent(v["seen"], feed_cutoff) or g in merged}
     save_archive(archive)
 
     items_list = [
