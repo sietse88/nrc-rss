@@ -1,8 +1,7 @@
 {
  "http://www.nrc.nl/4903434": {
   "categories": [
-   "Buitenland",
-   "Voorpagina"
+   "Buitenland"
   ],
   "description": "De militaire steun is een voorbeeld van de schaduwoorlog die Rusland en Oekraïne ver van hun eigen front voeren.",
   "enclosure": {
@@ -10,7 +9,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/7ImyHJoZdyXxhvB2dqQ7q2c-v3w=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31102242/311226BUI_2040418495_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2025/08/19/oekraineblog-19-aug-a4903434",
   "pubDate": "Tue, 19 Aug 2025 14:41:39 +0200",
   "seen": "Sun, 06 Dec 2026 01:45:51 +0000",
@@ -26,7 +25,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/3derqY8Pw0CKfvycRS5Rs1KQIOo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/30090059/301226VER_2040377342_truth-social.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2025/09/19/amerikaanse-politiek-19-september-a4906609",
   "pubDate": "Fri, 19 Sep 2025 04:35:50 +0200",
   "seen": "Sun, 06 Dec 2026 01:45:51 +0000",
@@ -34,8 +33,7 @@
  },
  "http://www.nrc.nl/4910786": {
   "categories": [
-   "Economie",
-   "Voorpagina"
+   "Economie"
   ],
   "description": "Ook de Rabobank meldt nu een cyberveiligheidsincident. Klanten van de Rabobank kunnen tijdelijk geen spaarrekening openen, aanpassen of sluiten.",
   "enclosure": {
@@ -43,27 +41,11 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/q23zUXo2gVK9jojvAd3dh6Bz-70=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2027/01/01105828/010127ECO_2040439203_rabo.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2025/10/26/economieblog-a4910786",
   "pubDate": "Mon, 27 Oct 2025 00:05:00 +0100",
   "seen": "Sun, 06 Dec 2026 01:45:51 +0000",
   "title": "Nu ook Rabobank getroffen door cyberincident"
- },
- "http://www.nrc.nl/4913191": {
-  "categories": [
-   "Economie"
-  ],
-  "description": "Hij maakte Berkshire Hathaway tot een van ’s werelds meest winstgevende investeringsbedrijven, het concern maakte hem tot een van de rijkste mensen ter wereld. Decennialang laafden beleggers zich aan de wijsheden van miljardair Warren Buffett.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/pgqTbD34xk466b3j5e2Z01eR5u8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/11/24104732/ECO_2024193112_buffett.jpg"
-  },
-  "last": "Thu, 03 Dec 2026 19:39:46 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/01/als-langetermijnbelegger-vol-beurswijsheden-korte-tijd-de-rijkste-man-ter-wereld-a4913191",
-  "pubDate": "Wed, 02 Dec 2026 00:39:50 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "'Regel één: lijd nooit verlies. Regel twee: vergeet nooit regel één.' Zo simpel was het volgens superbelegger Warren Buffett om te investeren"
  },
  "http://www.nrc.nl/4913771": {
   "categories": [
@@ -107,7 +89,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/OVZyJP93elK7MULGCSfbNHmSyk8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/27093914/271226VER_2040274457_beirut.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/02/28/liveblog-iran-a4921056",
   "pubDate": "Sat, 28 Feb 2026 07:58:06 +0100",
   "seen": "Sun, 06 Dec 2026 01:45:51 +0000",
@@ -123,7 +105,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/MFVJTuImXsvQDfGZ9dfSVOVi0XQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/13163211/131226DEN_2034295571_kosto3.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/13/als-vroege-kwartiermaker-van-een-strenger-vreemdelingenbeleid-overleefde-aad-kosto-een-bomaanslag-a4929590",
   "pubDate": "Sun, 13 Dec 2026 15:55:52 +0100",
   "seen": "Mon, 14 Dec 2026 01:05:50 +0000",
@@ -219,7 +201,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/adDDweMq_hchdF7vHyDnAaGik_c=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e9195f4-Roelants%252C%2520Carolien%25201280%2520x%2520768.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/09/09/de-benzine-wordt-weer-duurder-a4936225",
   "pubDate": "Wed, 09 Sep 2026 16:13:00 +0200",
   "seen": "Sun, 06 Dec 2026 01:45:51 +0000",
@@ -235,7 +217,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/2zgs29Iz1E0dT3vPz_d3KfJ8uYo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/09/22165802/BOE_2036742337_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/08/intrigerend-verhaal-over-de-groenlandse-vrouw-arnarulunguaq-die-meeging-op-de-thule-expeditie-a4937037",
   "pubDate": "Tue, 08 Dec 2026 15:41:58 +0100",
   "seen": "Wed, 09 Dec 2026 00:49:40 +0000",
@@ -251,7 +233,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/adDDweMq_hchdF7vHyDnAaGik_c=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e9195f4-Roelants%252C%2520Carolien%25201280%2520x%2520768.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/09/22/waarom-niemand-wil-helpen-in-jemen-a4937245",
   "pubDate": "Tue, 22 Sep 2026 16:36:00 +0200",
   "seen": "Sun, 06 Dec 2026 01:45:51 +0000",
@@ -267,7 +249,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/it8l_vrGBiepLV4jHi5yR9tuHo0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/11192000/121126BUI_2036325461_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/17/tot-tien-uur-s-avonds-laten-zuid-koreaanse-scholieren-zich-bijspijkeren-voor-het-allesbepalende-examen-a4937686",
   "pubDate": "Tue, 17 Nov 2026 10:53:21 +0100",
   "seen": "Tue, 17 Nov 2026 14:37:55 +0000",
@@ -315,7 +297,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/adDDweMq_hchdF7vHyDnAaGik_c=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e9195f4-Roelants%252C%2520Carolien%25201280%2520x%2520768.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/10/06/het-is-kinderboekenweek-maar-niet-in-oorlogsgebied-a4938229",
   "pubDate": "Tue, 06 Oct 2026 15:55:00 +0200",
   "seen": "Sun, 06 Dec 2026 10:32:42 +0000",
@@ -336,22 +318,6 @@
   "pubDate": "Mon, 05 Oct 2026 14:39:27 +0200",
   "seen": "Sun, 06 Dec 2026 01:45:51 +0000",
   "title": "In de schaduw van Jesse Klaver"
- },
- "http://www.nrc.nl/4938437": {
-  "categories": [
-   "Beste van NRC"
-  ],
-  "description": "El Niño, het weerfenomeen dat het wereldwijde klimaat ontregelt, is dit jaar sterker dan ooit. Dat gaat leiden tot droogte én zware regenval. Waar zijn de grootste extremen te verwachten?",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/_7fP7p7TvXT_olvcF2vH4HBwIpU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/10/26111036/301026WET_2036957074_1.jpg"
-  },
-  "last": "Sun, 06 Dec 2026 01:45:51 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/10/29/de-super-el-nino-is-begonnen-hoe-erg-kan-het-worden-a4938437",
-  "pubDate": "Thu, 29 Oct 2026 06:00:00 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "De ‘super-El Niño’ is begonnen. Hoe erg kan het worden?"
  },
  "http://www.nrc.nl/4938536": {
   "categories": [
@@ -481,22 +447,6 @@
   "seen": "Sat, 12 Dec 2026 19:52:37 +0000",
   "title": "Wachten op een telefoontje van Geert Wilders"
  },
- "http://www.nrc.nl/4938866": {
-  "categories": [
-   "Buitenland"
-  ],
-  "description": "Honderdplusser Betsabeth Álvarez de Balanta zag Colombia ingrijpend veranderen, en de laatste jaren ook het geweld terugkeren in haar regio. Zelf bemoeit ze zich niet meer met politiek. „Ik wandel dagelijks en drink al zo’n honderd jaar bijna iedere ochtend een kop van onze eigen cacao.”",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/Xhb6LYvsQZjIccHhd8HeJKYUOwE=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/30111612/021226BUI_2033635393_10.jpg"
-  },
-  "last": "Mon, 07 Dec 2026 01:55:28 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/de-chocoladeballen-van-haar-moeder-zijn-in-heel-colombia-een-succes-a4938866",
-  "pubDate": "Wed, 02 Dec 2026 14:00:00 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "De chocoladeballen van haar moeder zijn in heel Colombia een succes"
- },
  "http://www.nrc.nl/4938971": {
   "categories": [
    "Beste van NRC"
@@ -523,7 +473,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eWiZfYS2TSyjVsxSXPelIChtr9Q=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/wp-content/uploads/2026/11/04145051/061126ZAT_Featured-Image.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/06/de-oude-vervuilende-industrie-lekker-laten-uitsterven-zo-werkt-het-niet-dan-valt-de-hele-jengatoren-om-a4938972",
   "pubDate": "Fri, 06 Nov 2026 15:51:00 +0100",
   "seen": "Mon, 07 Dec 2026 01:55:28 +0000",
@@ -539,7 +489,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/s8NN42UiPy6v_viW7mnzoaJ7-P8=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/f330ee3-Rubriek_KoningKijkt_WEB_HP_Duotoon.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/10/19/de-vrouw-die-jesse-klaver-en-laurens-dassen-bij-elkaar-bracht-a4939299",
   "pubDate": "Mon, 19 Oct 2026 15:30:08 +0200",
   "seen": "Thu, 19 Nov 2026 03:39:24 +0000",
@@ -555,7 +505,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/adDDweMq_hchdF7vHyDnAaGik_c=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e9195f4-Roelants%252C%2520Carolien%25201280%2520x%2520768.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/10/20/de-muur-tegen-de-asieltsunami-a4939350",
   "pubDate": "Tue, 20 Oct 2026 15:21:00 +0200",
   "seen": "Fri, 20 Nov 2026 03:30:38 +0000",
@@ -571,7 +521,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/xTM3N_cIcih0Xh5H8FvpWbV_OuA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/19095939/221126CUL_2037246038_content.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/20/hoe-werkt-de-nederlandse-influencer-economie-elke-dag-worden-scrollers-geboren-en-gaan-tv-kijkers-dood-a4939632",
   "pubDate": "Fri, 20 Nov 2026 17:25:25 +0100",
   "seen": "Fri, 20 Nov 2026 21:16:06 +0000",
@@ -587,7 +537,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/XwSPr1KweHZVLHaJuU2CK37sQl4=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/wp-content/uploads/2026/08/31131117/Rubriek_KoningKijkt_WEB_HP_Duotoon.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/10/26/de-tachtigjarige-oorlog-van-caroline-van-der-plas-a4939797",
   "pubDate": "Mon, 26 Oct 2026 17:25:37 +0100",
   "seen": "Fri, 27 Nov 2026 02:56:22 +0000",
@@ -603,7 +553,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/LG3Ff9IOYlK6e2jtew2qTBe3MaY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/09/25105402/web-HP-Zitting-3_NIEUW_Panorama_advocaat-en-verdachte_Leonieke-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/01/zo-acrobatisch-ben-ik-niet-ik-ben-geen-spider-man-zegt-jamal-die-wordt-verdacht-van-een-dubbele-woninginbraak-a4940035",
   "pubDate": "Sun, 01 Nov 2026 19:45:00 +0100",
   "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
@@ -699,7 +649,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eMDATulQv5IT1_XDgK9j9Kgqoko=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/6c04cea-Haagse%2520Zaken%2520-%2520Banner_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/10/31/de-aanzwellende-crisis-bij-de-vvd-a4940194",
   "pubDate": "Sat, 31 Oct 2026 05:30:00 +0100",
   "seen": "Tue, 01 Dec 2026 02:33:55 +0000",
@@ -747,7 +697,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/s8NN42UiPy6v_viW7mnzoaJ7-P8=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/f330ee3-Rubriek_KoningKijkt_WEB_HP_Duotoon.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/02/in-de-werkkamer-van-sgper-chris-stoffer-a4940312",
   "pubDate": "Mon, 02 Nov 2026 15:30:00 +0100",
   "seen": "Fri, 04 Dec 2026 10:20:00 +0000",
@@ -779,7 +729,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/adDDweMq_hchdF7vHyDnAaGik_c=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e9195f4-Roelants%252C%2520Carolien%25201280%2520x%2520768.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/03/wordt-het-nou-weer-oorlog-of-niet-a4940375",
   "pubDate": "Tue, 03 Nov 2026 16:22:00 +0100",
   "seen": "Fri, 04 Dec 2026 10:20:00 +0000",
@@ -795,7 +745,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/izM-lbBgW_WPekUTccfkAdBLmuI=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/14105104/161226BUI_2037743127_HP.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/harumi-fujimoto-heeft-geen-saai-moment-in-haar-eeuw-op-aarde-gehad-a4940377",
   "pubDate": "Wed, 16 Dec 2026 19:00:00 +0100",
   "seen": "Thu, 17 Dec 2026 13:26:36 +0000",
@@ -811,7 +761,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/BhgDzlNVvWEzyvQZ8FPVKVJkt48=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/04145550/051126ECO_2038139798_starlinkEU.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/08/de-oekraiense-afhankelijkheid-van-musks-satellieten-dwingt-europa-een-alternatief-te-zoeken-voor-starlink-maar-hoe-a4940384",
   "pubDate": "Sun, 08 Nov 2026 15:39:47 +0100",
   "seen": "Wed, 09 Dec 2026 12:55:24 +0000",
@@ -859,7 +809,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/NMppcEdyLpr4CwMGTHrWe9S9KA8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/12112952/131126ECO_2037700776_WEB_FI_ILLU_Zorgverzekeringen_Leila-Hak.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/13/zorgpremies-opnieuw-hard-omhoog-meer-marktwerking-moest-de-zorg-beter-en-betaalbaarder-maken-twintig-jaar-geleden-hoe-pakt-dat-nu-uit-a4940543",
   "pubDate": "Fri, 13 Nov 2026 13:12:02 +0100",
   "seen": "Fri, 13 Nov 2026 17:51:53 +0000",
@@ -891,7 +841,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oY0UF0ccQPpvBg3OrwE_XwL2fWs=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/07/gruyter-caroline-de-2019-01-c.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/06/le-pen-als-franse-trump-wordt-erg-gecompliceerd-a4940626",
   "pubDate": "Fri, 06 Nov 2026 12:07:00 +0100",
   "seen": "Mon, 07 Dec 2026 01:55:28 +0000",
@@ -939,7 +889,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/FZ98WneqPAziHKeKBc4cFDGoSbw=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/20145341/231126BUI_2038259832_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/25/west-afrika-is-doorvoerhaven-en-bestemming-voor-drugs-ook-vanuit-nederland-senegal-wordt-door-dit-soort-middelen-overspoeld-a4940654",
   "pubDate": "Wed, 25 Nov 2026 18:48:11 +0100",
   "seen": "Thu, 26 Nov 2026 11:03:17 +0000",
@@ -955,7 +905,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/LG3Ff9IOYlK6e2jtew2qTBe3MaY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/09/25105402/web-HP-Zitting-3_NIEUW_Panorama_advocaat-en-verdachte_Leonieke-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/08/de-momfluencer-verdient-haar-geld-met-filmpjes-en-fotos-van-haar-kinderen-nu-wil-hun-vader-dat-dit-stopt-ze-willen-buitenspelen-a4940677",
   "pubDate": "Sun, 08 Nov 2026 19:45:00 +0100",
   "seen": "Wed, 09 Dec 2026 12:55:24 +0000",
@@ -987,7 +937,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/IWDSSJ7_WmMD-DIcH3KIPL42ebo=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/podcasts/wp-content/blogs.dir/131/files/2021/03/haagsezakenfeatured.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/07/casinopolitiek-coalitiediscipline-en-de-grote-gok-met-het-belastingplan-a4940752",
   "pubDate": "Sat, 07 Nov 2026 05:30:00 +0100",
   "seen": "Tue, 08 Dec 2026 02:17:31 +0000",
@@ -1019,7 +969,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/s8NN42UiPy6v_viW7mnzoaJ7-P8=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/f330ee3-Rubriek_KoningKijkt_WEB_HP_Duotoon.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/09/een-appje-van-dick-voor-geert-wilders-a4940939",
   "pubDate": "Mon, 09 Nov 2026 16:22:16 +0100",
   "seen": "Thu, 10 Dec 2026 19:53:55 +0000",
@@ -1051,7 +1001,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/YOFoMQwUFTju04NK0LpSvece670=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/18163153/201126ECO_2038014838_roel01.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/20/het-lijntje-tussen-tata-steel-en-den-haag-is-nog-nooit-zo-dun-geweest-als-nu-a4940988",
   "pubDate": "Fri, 20 Nov 2026 17:32:57 +0100",
   "seen": "Fri, 20 Nov 2026 21:16:06 +0000",
@@ -1115,7 +1065,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/bBdXB5Xy59U_YkhIXi1uoz3ACc0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/11162744/131126ECO_2038446988_KLM_Dragend.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/13/het-gratis-broodje-kaas-verdween-al-na-bezuinigingen-moet-bij-klm-het-warme-gevoel-van-de-medewerkers-komen-a4941075",
   "pubDate": "Fri, 13 Nov 2026 17:00:00 +0100",
   "seen": "Fri, 13 Nov 2026 17:51:53 +0000",
@@ -1131,7 +1081,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/sSl7tairFD6-Dv0fGyR96P_pUio=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/18105951/181126BIN_2038373034_droogte1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/18/ongeloof-na-een-droge-zomer-nederland-bezuinigt-op-droogtemaatregelen-zou-tot-een-verhoging-van-de-waterschapslasten-kunnen-leiden-a4941103",
   "pubDate": "Wed, 18 Nov 2026 16:00:00 +0100",
   "seen": "Wed, 18 Nov 2026 22:05:51 +0000",
@@ -1147,7 +1097,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oY0UF0ccQPpvBg3OrwE_XwL2fWs=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/07/gruyter-caroline-de-2019-01-c.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/13/een-nieuw-sociaal-contract-a4941208",
   "pubDate": "Fri, 13 Nov 2026 12:14:00 +0100",
   "seen": "Fri, 13 Nov 2026 17:51:53 +0000",
@@ -1163,7 +1113,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/CejRdWEv5OCgudCdDgHJCTdVfKw=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/12204348/131126ECO_2038524788_nieuw.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/12/de-ontluisterende-val-van-trump-fluisteraar-jensen-huang-lijkt-goed-getimed-a4941227",
   "pubDate": "Thu, 12 Nov 2026 21:08:44 +0100",
   "seen": "Thu, 12 Nov 2026 20:55:19 +0000",
@@ -1211,27 +1161,11 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/LG3Ff9IOYlK6e2jtew2qTBe3MaY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/09/25105402/web-HP-Zitting-3_NIEUW_Panorama_advocaat-en-verdachte_Leonieke-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/15/de-brandstichting-was-een-schreeuw-om-hulp-maar-wel-een-heel-gevaarlijke-zegt-de-rechter-a4941306",
   "pubDate": "Sun, 15 Nov 2026 19:55:00 +0100",
   "seen": "Sun, 15 Nov 2026 22:57:17 +0000",
   "title": "De brandstichting was een schreeuw om hulp, maar wel ‘een heel gevaarlijke’, zegt de rechter"
- },
- "http://www.nrc.nl/4941346": {
-  "categories": [
-   "Binnenland"
-  ],
-  "description": "Philip Morris profileert zich tegenwoordig als een bedrijf dat een rookvrije toekomst nastreeft. Volgens de Stichting Rookpreventie Jeugd overtreedt het de wet in de wijze waarop het verhitte tabak in de markt zet. „Bovendien is er nog veel onduidelijk over de schade die het product op de lange termijn veroorzaakt.”",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/xnsgVANuwrgYzeVsExqV85ULy88=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02105712/021226BIN_2038089220_philipmorris1.jpg"
-  },
-  "last": "Tue, 08 Dec 2026 13:26:12 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/opnieuw-aangifte-tegen-tabaksgigant-philip-m-nu-wegens-misleiding-en-bedrog-a4941346",
-  "pubDate": "Wed, 02 Dec 2026 11:04:44 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Nieuwe aangifte tegen tabaksgigant ‘Philip M.’, nu wegens misleiding en bedrog"
  },
  "http://www.nrc.nl/4941389": {
   "categories": [
@@ -1243,11 +1177,27 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/IWDSSJ7_WmMD-DIcH3KIPL42ebo=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/podcasts/wp-content/blogs.dir/131/files/2021/03/haagsezakenfeatured.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/14/een-kabinetsval-in-slow-motion-a4941389",
   "pubDate": "Sat, 14 Nov 2026 05:30:00 +0100",
   "seen": "Sat, 14 Nov 2026 06:42:16 +0000",
   "title": "Haagse Zaken | Een kabinetsval in slow-motion?"
+ },
+ "http://www.nrc.nl/4941511": {
+  "categories": [
+   "Economie"
+  ],
+  "description": "<p>Het eerste ton binnenharken, is het moeilijkst, aldus een rijke zakenpartner van overleden superbelegger Warren Buffett. Toch is ongeveer de helft van de Nederlanders &#8217;tonnair&#8217;. Hoe word je dat? &#8222;Ik kan nu een ochtend vrijnemen als ik daar zin in heb. Daar heb je geen miljoen voor nodig.”</p>",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/bbifLoR7MD8nIa69dNixnt6Ksfk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29121303/041226ECO_2038442567_WEB_FI-Montage_Tonnairs.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/hoe-krijg-je-meer-dan-een-ton-op-je-rekening-het-kostte-me-zoveel-nachtrust-ik-moest-wel-in-actie-komen-a4941511",
+  "pubDate": "Fri, 01 Jan 2027 14:44:00 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "Hoe krijg je meer dan een ton op je rekening? &#8216;Het kostte me zoveel nachtrust, ik moest wel in actie komen&#8217;"
  },
  "http://www.nrc.nl/4941527": {
   "categories": [
@@ -1259,7 +1209,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/s8NN42UiPy6v_viW7mnzoaJ7-P8=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/f330ee3-Rubriek_KoningKijkt_WEB_HP_Duotoon.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/16/gidi-markuszower-laat-zich-alleen-door-geert-de-les-lezen-a4941527",
   "pubDate": "Mon, 16 Nov 2026 19:55:00 +0100",
   "seen": "Mon, 16 Nov 2026 22:17:57 +0000",
@@ -1275,7 +1225,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/adDDweMq_hchdF7vHyDnAaGik_c=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e9195f4-Roelants%252C%2520Carolien%25201280%2520x%2520768.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/17/de-voors-en-tegens-van-egypte-a4941583",
   "pubDate": "Tue, 17 Nov 2026 12:20:21 +0100",
   "seen": "Tue, 17 Nov 2026 14:37:55 +0000",
@@ -1291,7 +1241,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/QYXBae4ekQolRYNYLL4QbYxPh-c=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/20095026/231126BUI_2037419506_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/23/chinas-sponssteden-moeten-de-klappen-van-klimaatverandering-beter-kunnen-opvangen-a4941599",
   "pubDate": "Mon, 23 Nov 2026 13:16:39 +0100",
   "seen": "Tue, 24 Nov 2026 12:41:19 +0000",
@@ -1307,7 +1257,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/IkgGzd9ANW2MZyBtYzvh-U6jeaE=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18092552/201226BUI_2036325542_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/zuid-koreanen-zoeken-bij-waarzeggers-naar-houvast-over-de-toekomst-een-goede-remedie-voor-zorgen-over-later-a4941605",
   "pubDate": "Tue, 22 Dec 2026 18:00:00 +0100",
   "seen": "Wed, 23 Dec 2026 10:25:33 +0000",
@@ -1323,7 +1273,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/GHvQV8knCyWbceCpJ0g6lORmS1c=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/03103227/281126WEE_2037059547_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/27/schrijfster-jenny-erpenbeck-ik-denk-dat-een-lezer-ook-eens-het-kwaad-in-zichzelf-zou-moeten-herkennen-a4941679",
   "pubDate": "Fri, 27 Nov 2026 15:04:18 +0100",
   "seen": "Mon, 30 Nov 2026 11:51:30 +0000",
@@ -1339,7 +1289,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/BIaM7SU2WDyIuQxcCu2ttuno-B4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/20161007/251126BUI_2038760786_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/29/onze-hemel-is-ons-afgenomen-zeldzame-tropische-gletsjer-in-west-papoea-is-bijna-gesmolten-a4941724",
   "pubDate": "Sun, 29 Nov 2026 18:30:00 +0100",
   "seen": "Mon, 30 Nov 2026 11:51:30 +0000",
@@ -1355,7 +1305,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/ZH0zrhJHf8htGPCuEspJ5SdycGc=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/18132145/201126BUI_2038690990_-web-1920.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/20/met-miljoenen-breukjes-kan-europa-loskomen-van-de-amerikaanse-techoligarchie-a4941735",
   "pubDate": "Fri, 20 Nov 2026 17:32:53 +0100",
   "seen": "Fri, 20 Nov 2026 21:16:06 +0000",
@@ -1371,7 +1321,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/F_T3o-vvTVaaMXnVT7-fXBgY2gI=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/20121332/201126BIN_2038524455_pwn1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/22/niets-enthousiasmeert-watermanagers-meer-dan-water-dat-langer-wordt-vastgehouden-in-de-bodem-a4941808",
   "pubDate": "Sun, 22 Nov 2026 19:15:00 +0100",
   "seen": "Sun, 22 Nov 2026 22:31:54 +0000",
@@ -1387,7 +1337,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/wkYeh9yqJdZNToP6CD_pLCHrJy0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/19092134/191126BUI_2038799890_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/19/de-militaire-coalitie-van-rsf-leider-hemedti-begint-scheuren-te-vertonen-door-de-vele-overlopers-liep-de-soedanese-militie-een-gevoelige-klap-op-a4941809",
   "pubDate": "Thu, 19 Nov 2026 16:34:24 +0100",
   "seen": "Fri, 20 Nov 2026 13:09:20 +0000",
@@ -1403,7 +1353,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oY0UF0ccQPpvBg3OrwE_XwL2fWs=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/07/gruyter-caroline-de-2019-01-c.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/20/omarm-de-rommeligheid-van-europa-a4941828",
   "pubDate": "Fri, 20 Nov 2026 17:22:10 +0100",
   "seen": "Fri, 20 Nov 2026 21:16:06 +0000",
@@ -1419,7 +1369,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/DfWIlshsQtzZucIQkp9Idm974rQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/11145738/131226BUI_2038806013_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/13/bijna-alle-palestijnse-gevangenen-in-israel-lijden-aan-schurft-het-is-makkelijk-te-bestrijden-maar-dat-doet-de-gevangenisdienst-bewust-niet-a4941867",
   "pubDate": "Sun, 13 Dec 2026 19:51:00 +0100",
   "seen": "Mon, 14 Dec 2026 01:05:50 +0000",
@@ -1435,7 +1385,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/LG3Ff9IOYlK6e2jtew2qTBe3MaY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/09/25105402/web-HP-Zitting-3_NIEUW_Panorama_advocaat-en-verdachte_Leonieke-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/22/de-arts-gebruikte-ai-om-dossiers-van-patienten-te-beoordelen-en-deelde-hun-gegevens-in-openai-als-ik-een-naam-in-chatgpt-heb-laten-staan-betreur-ik-dat-zeer-a4941911",
   "pubDate": "Sun, 22 Nov 2026 19:35:00 +0100",
   "seen": "Sun, 22 Nov 2026 22:31:54 +0000",
@@ -1467,7 +1417,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/g8G0TiHLuvUcrTcCoxNdLJC-908=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/20121852/201126BIN_2038524687_kloosterman3.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/23/in-een-land-met-een-wateroverschot-is-de-drinkwaterwinning-veel-te-broos-zegt-deze-hydroloog-dat-is-falen-van-het-systeem-a4941932",
   "pubDate": "Mon, 23 Nov 2026 11:42:52 +0100",
   "seen": "Mon, 23 Nov 2026 14:54:11 +0000",
@@ -1499,7 +1449,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eMDATulQv5IT1_XDgK9j9Kgqoko=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/6c04cea-Haagse%2520Zaken%2520-%2520Banner_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/21/de-wonderlijke-verzoening-van-het-kabinet-jetten-a4941980",
   "pubDate": "Sat, 21 Nov 2026 04:30:00 +0100",
   "seen": "Sat, 21 Nov 2026 11:23:12 +0000",
@@ -1515,7 +1465,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/zu1zmD01_oWSTieBG_01CfQBqfM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15103719/181226BUI_2038470703_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/honduras-brak-met-taiwan-en-koos-voor-china-en-de-economische-klap-was-groot-a4942060",
   "pubDate": "Tue, 22 Dec 2026 14:42:00 +0100",
   "seen": "Tue, 22 Dec 2026 16:57:12 +0000",
@@ -1563,7 +1513,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/DWBEL8iADXu2_1if9255aaT_wUU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/23120911/231126BUI_2038183973_4-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/23/tanzaniaanse-jigar-ganatra-maakte-prijswinnende-film-over-een-kameleon-dit-dier-was-er-de-hele-tijd-hij-zag-jou-maar-jij-zag-hem-niet-a4942080",
   "pubDate": "Mon, 23 Nov 2026 16:16:09 +0100",
   "seen": "Mon, 30 Nov 2026 11:51:30 +0000",
@@ -1579,7 +1529,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/MSuXhUIzFynoLcOL9530DBy03z8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/23085913/231126DEN_2038940267_stientje.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/23/het-blijkt-telkens-onmogelijk-de-afbouw-van-fossiele-brandstoffen-te-bespreken-zegt-de-klimaatminister-na-de-mislukte-top-a4942092",
   "pubDate": "Mon, 23 Nov 2026 16:12:41 +0100",
   "seen": "Tue, 24 Nov 2026 02:19:36 +0000",
@@ -1595,7 +1545,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/s8NN42UiPy6v_viW7mnzoaJ7-P8=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/f330ee3-Rubriek_KoningKijkt_WEB_HP_Duotoon.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/23/aandacht-trekken-van-politici-met-brownies-of-een-bloederige-foto-a4942114",
   "pubDate": "Mon, 23 Nov 2026 19:45:00 +0100",
   "seen": "Tue, 24 Nov 2026 02:19:36 +0000",
@@ -1627,7 +1577,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/t7wuFlV4m1Gszf84-mE3T2ABTXo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/24092414/241126BUI_2038947200_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/24/hypocrisie-geldverspilling-en-onervarenheid-het-mislukken-van-de-klimaattop-straalt-af-op-turkije-en-australie-a4942134",
   "pubDate": "Tue, 24 Nov 2026 15:34:21 +0100",
   "seen": "Wed, 25 Nov 2026 17:24:11 +0000",
@@ -1675,7 +1625,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/vArYRhk7JofPZLGZP3LDww5Dbvs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/09/24164018/web-Zitting-5_NIEUW_Panorama_rechters_Leonieke.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/05/hij-verstopte-het-lijk-van-zn-vader-bijna-vier-jaar-lang-op-zolder-verzaagd-versneden-en-verpakt-in-negentien-vuilniszakken-a4942204",
   "pubDate": "Sat, 05 Dec 2026 10:52:52 +0100",
   "seen": "Sat, 05 Dec 2026 10:53:40 +0000",
@@ -1691,7 +1641,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/LHCjGysxNS96QpyGPXRYWYsODy4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17104438/181226BUI_2038579179_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/eurocommissaris-wopke-hoekstra-is-goed-geland-in-brussel-het-interessante-van-hem-is-dat-hij-minder-wordt-gewantrouwd-a4942215",
   "pubDate": "Fri, 18 Dec 2026 16:30:00 +0100",
   "seen": "Fri, 18 Dec 2026 16:21:50 +0000",
@@ -1707,7 +1657,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/KIECXtF5ool7IwiQEK0vbk3sqq8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/25133247/261126BIN_2039008588_vdmeer.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/ik-kan-je-op-een-briefje-geven-dat-we-vaker-minderheidskabinetten-gaan-zien-a4942220",
   "pubDate": "Fri, 18 Dec 2026 13:10:23 +0100",
   "seen": "Fri, 18 Dec 2026 21:13:58 +0000",
@@ -1723,27 +1673,11 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/KCS8YaPNhUZdGpDtBUJ9x9z2P3c=/1280x/filters:no_upscale()/s3/static.nrc.nl/hpe/eb43c72-web-011226BUI_2038827558_inDrive1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/01/de-dagen-van-uber-in-nigeria-zijn-voorbij-aan-alternatieven-geen-gebrek-nigerianen-houden-nou-eenmaal-van-onderhandelen-a4942245",
   "pubDate": "Tue, 01 Dec 2026 14:46:04 +0100",
   "seen": "Tue, 01 Dec 2026 21:31:00 +0000",
   "title": "Plots vertrok Uber uit Nigeria. NRC doorkruiste miljoenenstad Lagos met alternatieven voor de taxi-app. ‘Nigerianen houden nou eenmaal van onderhandelen’"
- },
- "http://www.nrc.nl/4942251": {
-  "categories": [
-   "Binnenland"
-  ],
-  "description": "Het kabinet zet zwaar in op een strengere aanpak van asielzoekers die volgens Europese regels in een ander land thuishoren. Maar ze blijken amper in de sobere opvang of in vreemdelingendetentie geplaatst te worden. Ook overdrachten aan andere EU-landen blijven achter.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/kNkiPcjE6sNhgmTYU1gN1juqzpQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/25131733/251126BIN_2039033023_asiel2.jpg"
-  },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/11/25/strengere-aanpak-van-migranten-die-hun-asielaanvraag-in-een-ander-land-hebben-gedaan-komt-maar-moeizaam-op-gang-a4942251",
-  "pubDate": "Wed, 25 Nov 2026 19:42:00 +0100",
-  "seen": "Thu, 26 Nov 2026 01:50:01 +0000",
-  "title": "Kabinet-Jetten wil migranten die hun asielaanvraag in een ander land deden veel strenger aanpakken. Dat lukt tot nu toe amper"
  },
  "http://www.nrc.nl/4942259": {
   "categories": [
@@ -1755,7 +1689,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/80_mvoad8RhbCa3AF2MbE5YiP-Y=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02092750/091226BUI_2039048627_nrc_victorian_web_lede_Lynne-Brouwer.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/11/radicaal-rechtse-influencer-matthias-code-victorian-opereert-vanuit-het-hart-van-de-europese-democratie-a4942259",
   "pubDate": "Fri, 11 Dec 2026 04:00:00 +0100",
   "seen": "Fri, 11 Dec 2026 10:22:29 +0000",
@@ -1771,7 +1705,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/aZ_ekRd0nP1MQgMRCTkgUxcmuBA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/26143629/261126BUI_2038967925_libie.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/26/wat-doet-oekraine-in-libie-waar-russen-vechten-vechten-oekrainers-aan-de-andere-kant-a4942269",
   "pubDate": "Thu, 26 Nov 2026 15:02:17 +0100",
   "seen": "Thu, 26 Nov 2026 20:15:02 +0000",
@@ -1787,7 +1721,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/LG3Ff9IOYlK6e2jtew2qTBe3MaY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/09/25105402/web-HP-Zitting-3_NIEUW_Panorama_advocaat-en-verdachte_Leonieke-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/29/met-de-geur-van-braaksel-en-stinkkaas-wilden-drie-activisten-de-consument-tot-inkeer-brengen-a4942286",
   "pubDate": "Sun, 29 Nov 2026 19:45:00 +0100",
   "seen": "Sun, 29 Nov 2026 19:24:35 +0000",
@@ -1883,7 +1817,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oY0UF0ccQPpvBg3OrwE_XwL2fWs=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/07/gruyter-caroline-de-2019-01-c.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/27/het-westen-is-niet-schuldig-aan-de-oorlog-in-oekraine-a4942365",
   "pubDate": "Fri, 27 Nov 2026 19:45:00 +0100",
   "seen": "Fri, 27 Nov 2026 22:05:40 +0000",
@@ -1915,7 +1849,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oIMB5_08_Wk25eY5CarmGawTt6o=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/25142740/271126BIN_2039063513_utrecht.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/28/muhammed-19-haalde-vrienden-over-om-te-stoppen-met-drugs-en-wilde-mbo-gaan-doen-maar-stierf-in-een-vrieskist-op-straat-a4942387",
   "pubDate": "Sat, 28 Nov 2026 19:49:04 +0100",
   "seen": "Sat, 28 Nov 2026 21:01:39 +0000",
@@ -1979,7 +1913,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/9qwX9o3MkQDkLEI-2iHVismRdyY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/26155906/011226BIN_2039119137_spreiding.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/01/spreidingswet-levert-genoeg-asielplekken-op-laten-provincies-zien-nu-moeten-ze-er-nog-komen-a4942439",
   "pubDate": "Tue, 01 Dec 2026 10:00:39 +0100",
   "seen": "Tue, 01 Dec 2026 21:31:00 +0000",
@@ -1995,7 +1929,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/lxQxll9nCIORhgeM-fyKBkgAccs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/27120906/271126VER_2039153899_gaza.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/27/nederland-hoeft-gazanen-met-voorlopige-verblijfsvergunning-niet-te-helpen-om-visum-op-te-halen-in-jordanie-aan-de-politiek-niet-aan-de-rechter-a4942440",
   "pubDate": "Fri, 27 Nov 2026 12:53:00 +0100",
   "seen": "Fri, 27 Nov 2026 12:44:15 +0000",
@@ -2027,7 +1961,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/IWDSSJ7_WmMD-DIcH3KIPL42ebo=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/podcasts/wp-content/blogs.dir/131/files/2021/03/haagsezakenfeatured.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/28/waarom-de-vvd-opeens-openlijk-ruzie-maakt-a4942498",
   "pubDate": "Sat, 28 Nov 2026 05:00:00 +0100",
   "seen": "Sat, 28 Nov 2026 13:14:27 +0000",
@@ -2043,7 +1977,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/IFJ4cuwsOa_ZYQ7aV-Uup1LJFSo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/30202754/021226BOE_2039186199_brokken.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/02/in-venetie-zijn-schoonheid-en-spoken-altijd-heel-dichtbij-a4942501",
   "pubDate": "Wed, 02 Dec 2026 10:36:22 +0100",
   "seen": "Fri, 04 Dec 2026 19:16:23 +0000",
@@ -2075,7 +2009,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/IOijpfbahgtQa8Hr2DWmF9YSqgQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02150446/071226BUI_2039211818_3.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/06/waarom-soedan-in-de-internationale-diplomatie-vooral-een-humanitaire-crisis-moet-blijven-de-emiraten-zijn-simpelweg-belangrijker-dan-het-beeindigen-van-de-oorlog-a4942541",
   "pubDate": "Sun, 06 Dec 2026 13:40:35 +0100",
   "seen": "Mon, 07 Dec 2026 01:55:28 +0000",
@@ -2123,7 +2057,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/i8UVZXlgjKD8_tRGcbokeMiQ3KM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/30120743/301126VER_2039240997_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/30/werken-afschrikkende-maatregelen-als-een-rwandadeal-eigenlijk-wel-a4942591",
   "pubDate": "Mon, 30 Nov 2026 16:52:14 +0100",
   "seen": "Tue, 01 Dec 2026 02:33:55 +0000",
@@ -2155,7 +2089,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Iw1QqfmUMtdPEry2AHgnRQ5IrSU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/30113952/719812f0-46eb-49b7-a30b-7d9d39c83aae.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/30/alles-wat-een-minister-van-sociale-zaken-doet-grijpt-direct-in-op-het-leven-van-mensen-a4942594",
   "pubDate": "Mon, 30 Nov 2026 11:42:48 +0100",
   "seen": "Mon, 30 Nov 2026 11:51:30 +0000",
@@ -2171,7 +2105,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/4IciuD--np1phg5rIE7nhm4345M=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/08143057/101226BOE_2039250001_woodward1-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/09/legendarische-journalist-bob-woodward-altijd-gedreven-door-angst-dat-de-wereld-zou-instorten-a4942620",
   "pubDate": "Wed, 09 Dec 2026 11:11:12 +0100",
   "seen": "Thu, 10 Dec 2026 04:17:10 +0000",
@@ -2225,22 +2159,6 @@
   "seen": "Wed, 16 Dec 2026 18:05:47 +0000",
   "title": "Kerstkookstress? Voorbereiding is het halve diner"
  },
- "http://www.nrc.nl/4942634": {
-  "categories": [
-   "Den Haag"
-  ],
-  "description": "Het Rijk houdt vele registers bij. Die zijn van groot belang voor de economie en raken elke burger. Maar de cyberveiligheid ervan is niet in orde, blijkt uit onderzoek van de Rekenkamer. „Niet één organisatie voldeed aan alle veiligheidseisen.”",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/15cPsvij7Kbn7NTqgVlbdRl4U5s=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02122456/021226ECO_2039256266_irrgang.jpg"
-  },
-  "last": "Wed, 09 Dec 2026 12:55:24 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/rekenkamer-miljoenen-nederlanders-dreigen-in-problemen-te-komen-door-slechte-cyberveiligheid-overheid-a4942634",
-  "pubDate": "Wed, 02 Dec 2026 13:45:34 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Rekenkamer: ‘Miljoenen Nederlanders dreigen in problemen te komen door slechte cyberveiligheid overheid’"
- },
  "http://www.nrc.nl/4942636": {
   "categories": [
    "Voorpagina"
@@ -2257,22 +2175,6 @@
   "seen": "Sat, 05 Dec 2026 01:55:15 +0000",
   "title": "Schaatscoach Johan de Wit: ‘De buitenlandse toppers bij de mannen trainen meer en rijden veel harder’"
  },
- "http://www.nrc.nl/4942641": {
-  "categories": [
-   "Binnenland"
-  ],
-  "description": "Nederland krijgt meer grote agrarische bedrijven, en kleinere bedrijven stoppen juist vaak, zo blijkt uit de nieuwe <b>Staat van de Landbouw</b>. Terwijl het kabinet op meer duurzame agrariërs hoopt, maken weinig boeren de overstap.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/urbq84vD4jUvGL98VJkIwxRdfig=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/01202034/011226BIN_2038783524_dragend.jpg"
-  },
-  "last": "Fri, 04 Dec 2026 10:20:00 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/de-boer-die-biologisch-wordt-of-minder-dieren-wil-houden-blijft-zeldzaam-het-is-zwaar-om-de-cirkel-te-doorbreken-a4942641",
-  "pubDate": "Wed, 02 Dec 2026 10:00:00 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Opnieuw verdwijnen kleine en middelgrote boerenbedrijven: weinig boeren kiezen voor biologisch of krimp. ‘Het is zwaar om de cirkel te doorbreken’"
- },
  "http://www.nrc.nl/4942647": {
   "categories": [
    "Den Haag"
@@ -2283,7 +2185,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/s8NN42UiPy6v_viW7mnzoaJ7-P8=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/f330ee3-Rubriek_KoningKijkt_WEB_HP_Duotoon.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/11/30/dilan-yesilgoz-gaat-niet-op-cursus-of-zo-a4942647",
   "pubDate": "Mon, 30 Nov 2026 17:34:14 +0100",
   "seen": "Tue, 01 Dec 2026 02:33:55 +0000",
@@ -2331,7 +2233,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/rmdhQCG62ZKpObOsf0aUeuU2SK0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/07152305/071226BIN_2039061034_WEB_HP-Montage_Syriers.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/07/het-dilemma-twee-jaar-na-de-val-van-het-bewind-assad-hier-blijven-of-verplicht-terug-naar-syrie-nederland-voelt-niet-100-procent-als-thuis-maar-wel-70-procent-a4942680",
   "pubDate": "Mon, 07 Dec 2026 16:21:27 +0100",
   "seen": "Tue, 08 Dec 2026 02:17:31 +0000",
@@ -2347,7 +2249,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/adDDweMq_hchdF7vHyDnAaGik_c=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e9195f4-Roelants%252C%2520Carolien%25201280%2520x%2520768.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/01/over-de-geseling-van-een-iraanse-zangeres-a4942682",
   "pubDate": "Tue, 01 Dec 2026 17:19:30 +0100",
   "seen": "Tue, 01 Dec 2026 21:31:00 +0000",
@@ -2379,27 +2281,11 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/E0bUMkGZONmNouGSJ3T-BshSZbs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/30105019/011226BUI_2039236846_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/01/boren-naar-olie-in-de-noordzee-de-reputatie-van-de-britten-als-voorvechter-van-het-klimaat-staat-op-het-spel-a4942689",
   "pubDate": "Tue, 01 Dec 2026 19:19:33 +0100",
   "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
   "title": "Boren naar olie in de Noordzee? De reputatie van de Britten als voorvechter van het klimaat staat op het spel"
- },
- "http://www.nrc.nl/4942691": {
-  "categories": [
-   "Buitenland"
-  ],
-  "description": "In reactie op schendingen van het Poolse luchtruim door Russische raketten en drones, gaat Polen een no-flyzone instellen langs zijn grenzen met Oekraïne en Belarus. Warschau wil ook een vliegverbod langs de Oekraïense kant van de grens, maar de NAVO is daar tegen.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/mu2Fu5tq-BUqoNQrczCjf5c05KU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/01105157/011226BUI_2039229142_1.jpg"
-  },
-  "last": "Tue, 15 Dec 2026 12:47:46 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/01/pools-plan-voor-no-flyzone-moet-aanpak-russische-schendingen-versterken-maar-navo-acht-verbod-aan-oekraiense-zijde-te-riskant-a4942691",
-  "pubDate": "Tue, 01 Dec 2026 17:23:09 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Pools plan voor no-flyzone moet aanpak Russische schendingen versterken – maar NAVO acht verbod aan Oekraïense zijde te riskant"
  },
  "http://www.nrc.nl/4942697": {
   "categories": [
@@ -2433,22 +2319,6 @@
   "seen": "Sat, 05 Dec 2026 19:22:43 +0000",
   "title": "Renee van Asten (20) verkoos Ajax boven Harvard en speelt nu bij FC Barcelona. ‘Op vrije momenten wil ik het liefst studeren’"
  },
- "http://www.nrc.nl/4942713": {
-  "categories": [
-   "Voorpagina"
-  ],
-  "description": "Voor het eerst sinds de coronajaren stijgen de inkomsten van de culturele sector boven de inflatie uit. In 2025 is een grote inhaalslag gemaakt, zegt Bastiaan Vinkenburg van adviesbureau Berenschot.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/0Tm-oQ5Kv9Ct8S87HFp-MMybBjw=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/01121046/011226CUL_2039290628_-uprising-opera-zuid.jpg"
-  },
-  "last": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/01/bezuinigen-op-kunst-en-cultuur-integendeel-zegt-bastiaan-vinkenburg-van-berenschot-a4942713",
-  "pubDate": "Tue, 01 Dec 2026 16:43:18 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Bezuinigen overheden op kunst en cultuur? Integendeel, zegt Bastiaan Vinkenburg van Berenschot"
- },
  "http://www.nrc.nl/4942720": {
   "categories": [
    "Buitenland"
@@ -2459,7 +2329,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/cfiid_4N37bQAn-1O-E5JKAceH4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02124444/021226BUI_2039305678_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/02/in-honduras-ontvluchten-boeren-hun-door-el-nino-verdorde-akkers-a4942720",
   "pubDate": "Wed, 02 Dec 2026 13:47:41 +0100",
   "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
@@ -2529,102 +2399,6 @@
   "seen": "Thu, 03 Dec 2026 19:39:46 +0000",
   "title": "Marco Rubio ziet 'alarmerende tekenen' dat Poetin zijn oorlog in Oekraïne uitbreidt naar andere landen"
  },
- "http://www.nrc.nl/4942788": {
-  "categories": [
-   "Economie"
-  ],
-  "description": "De cijfers zijn bizar. Het is vier jaar geleden dat ChatGPT werd gelanceerd en nu gebruikt meer dan een op de drie mensen op aarde maandelijks of vaker een AI-chatbot.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/CkYq3oV0o70xGbrWB04bd5H3zPM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/06/17115911/Mooi-Werk-Ben-Tiggelaar-2025-09-1.jpg"
-  },
-  "last": "Fri, 11 Dec 2026 10:22:29 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/ai-schaamte-en-ander-emotioneel-ongemak-a4942788",
-  "pubDate": "Wed, 02 Dec 2026 15:49:27 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Op het werk schamen veel mensen zich voor hun AI-gebruik. Hoe zit dat?"
- },
- "http://www.nrc.nl/4942792": {
-  "categories": [
-   "Economie"
-  ],
-  "description": "Het aantal zzp’ers is de afgelopen twee jaar na een jarenlange stijging voor het eerst gedaald. Dat meldt het Centraal Bureau voor de Statistiek (CBS) woensdagochtend.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/rqyvt3mEThn0s52cnGtl3NOhmIo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/01183846/web-021226ECO_2039315779_.jpg"
-  },
-  "last": "Wed, 09 Dec 2026 00:49:40 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/na-jarenlange-stijging-neemt-het-aantal-zzpers-nu-af-a4942792",
-  "pubDate": "Wed, 02 Dec 2026 06:30:00 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Na jarenlange stijging neemt het aantal zzp’ers nu af"
- },
- "http://www.nrc.nl/4942809": {
-  "categories": [
-   "Binnenland"
-  ],
-  "description": "De OVV concludeert dat de Wilhelminatoren in Valkenburg bezweek door verzwakte mergelblokken en latere betonnen toevoegingen. Ook, zegt de raad, moeten de totale risico’s van rijksmonumenten beter in beeld komen, al is het „onzinnig om rood-witte lintjes te gaan spannen rond alle oude gebouwen in Nederland”.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/OPo9tATKY_8ujhGqVBIFlVVkMEU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/30144650/021226BIN_2039252852_.jpg"
-  },
-  "last": "Fri, 04 Dec 2026 10:20:00 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/instorting-wilhelminatoren-legt-blinde-vlek-bij-rijksmonumenten-bloot-iedereen-keek-maar-naar-een-klein-stukje-van-de-toren-a4942809",
-  "pubDate": "Wed, 02 Dec 2026 12:43:24 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Instorting Wilhelminatoren legt blinde vlek bij rijksmonumenten bloot: ‘Iedereen keek maar naar een klein stukje van de toren’"
- },
- "http://www.nrc.nl/4942820": {
-  "categories": [
-   "Buitenland"
-  ],
-  "description": "De Wereldzaken-leesclub is terug! Met deze keer het controversiële essay ‘The Clash of Civilizations?’ van Samuel Huntington.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/SnmUjjNyQFwf8LHFxgc0_IkAq9c=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/c3ae4b3-Wereldzaken_Item.jpg"
-  },
-  "last": "Mon, 14 Dec 2026 01:05:50 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/the-clash-of-civilizations-wat-staat-er-nou-echt-in-dit-beruchte-essay-a4942820",
-  "pubDate": "Wed, 02 Dec 2026 05:00:00 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "‘The Clash of Civilizations’: wat staat er nou echt in dit beruchte essay?"
- },
- "http://www.nrc.nl/4942822": {
-  "categories": [
-   "Economie"
-  ],
-  "description": "Goedemorgen!Jensen Huang heeft erkend dat Nvidia-chips zijn doorgesluisd naar China. Dat was het grootste nieuws uit een elf uur lang verhoor onder ede tijdens een besloten…",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/D1TnuFrE1OIfyQxY8Ha7r_bPR8U=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02075817/NVIDIA-CEO-CONGRESS-HUANG_78305835.jpg"
-  },
-  "last": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/huang-geeft-toe-bij-besloten-zitting-nvidia-chips-werden-jarenlang-naar-china-gesmokkeld-a4942822",
-  "pubDate": "Wed, 02 Dec 2026 08:06:31 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Huang geeft toe bij besloten zitting: Nvidia-chips werden jarenlang naar China gesmokkeld"
- },
- "http://www.nrc.nl/4942825": {
-  "categories": [
-   "Voorpagina"
-  ],
-  "description": "Bloedbank Sanquin krijgt ongeveer drie keer per maand pas na bloeddonatie een melding van Ozempicgebruik door de donor. Hoe gevaarlijk is de aanwezigheid van medicijnen in donorbloed? „Donoren hebben niet door dat Ozempic ook valt onder de medicijnen met bezwaren voor bloeddonatie.”",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/43kjOhzTPkQ35YJCTIqWOMV84uU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02081614/021226VER_2039329191_Sanquin.jpg"
-  },
-  "last": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/bloedbank-sanquin-moet-bloed-weggooien-wegens-ozempicgebruik-door-donoren-waarom-is-dat-risicovol-a4942825",
-  "pubDate": "Wed, 02 Dec 2026 14:34:41 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Bloedbank Sanquin moet bloed weggooien wegens Ozempicgebruik door donoren. Waarom is dat risicovol?"
- },
  "http://www.nrc.nl/4942829": {
   "categories": [
    "Economie"
@@ -2674,22 +2448,6 @@
   "seen": "Fri, 04 Dec 2026 19:16:23 +0000",
   "title": "Topman Magnum eet drie tot vier ijsjes per dag: ‘Laatst kreeg ik in India ‘spicy salta guava’-ijs’"
  },
- "http://www.nrc.nl/4942838": {
-  "categories": [
-   "Economie"
-  ],
-  "description": "Tijd om de balans op te maken na het eerste verhoor van Jensen Huang, die vorige week een spectaculaire comeback maakte als topman van Nvidia, de spin in het web van de AI-sector.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/9tSPIsnQBKdXSEG924RqxJBeExU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02105536/021226BUI_2039335985_Huang.jpg"
-  },
-  "last": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/de-belangrijkste-vragen-over-de-huang-affaire-blijven-na-het-eerste-verhoor-onbeantwoord-a4942838",
-  "pubDate": "Wed, 02 Dec 2026 11:00:09 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "De belangrijkste vragen over de Huang-affaire blijven na het eerste verhoor onbeantwoord"
- },
  "http://www.nrc.nl/4942843": {
   "categories": [
    "Beste van NRC"
@@ -2705,38 +2463,6 @@
   "pubDate": "Mon, 07 Dec 2026 15:34:02 +0100",
   "seen": "Tue, 08 Dec 2026 02:17:31 +0000",
   "title": "Deze Franse filosoof ageert tegen het blinde geloof in de democratie. ‘Soms moet je antidemocratisch zijn, als je sociale verbetering wil boeken’"
- },
- "http://www.nrc.nl/4942849": {
-  "categories": [
-   "Economie"
-  ],
-  "description": "Krijgen Nederlandse consumenten voldoende informatie om goed geïnformeerd te kunnen overstappen op een nieuwe zorgverzekering?",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/NuUlI1sGP2y4217xQsf9ji9sXt8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02120052/021226DEN_2039341354_zorgverzekeringen.jpg"
-  },
-  "last": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/zorgautoriteit-hoeft-niet-te-eisen-dat-zorgverzekeraar-overstappende-consument-volledig-informeert-a4942849",
-  "pubDate": "Wed, 02 Dec 2026 14:10:16 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Zorgautoriteit hoeft niet te eisen dat zorgverzekeraar overstappende consument volledig informeert"
- },
- "http://www.nrc.nl/4942850": {
-  "categories": [
-   "Economie"
-  ],
-  "description": "Als je dan toch zo nodig multimiljardair moet zijn, zou het fijn zijn als je jezelf op z’n minst gedraagt zoals Warren Buffett.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/IKfniWqK1L-CYRWCbCNrCgsb4mo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02113225/021226BUI_2039341980_buffett.jpg"
-  },
-  "last": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/warren-buffett-was-de-anti-jensen-huang-schrijft-cnn-a4942850",
-  "pubDate": "Wed, 02 Dec 2026 13:55:56 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "‘Warren Buffett was de anti-Jensen Huang’, schrijft CNN"
  },
  "http://www.nrc.nl/4942852": {
   "categories": [
@@ -2754,22 +2480,6 @@
   "seen": "Fri, 04 Dec 2026 19:16:23 +0000",
   "title": "Ruim dertig zwaarbewapende mannen belaagden zijn huis. Wie is Jan G. uit Overasselt?"
  },
- "http://www.nrc.nl/4942854": {
-  "categories": [
-   "Economie"
-  ],
-  "description": "Al in 2006 beloofde Warren Buffett plechtig om 99 procent van zijn vermogen „bij leven of bij dood” weg te geven aan goede doelen. Nu de superbelegger op 96-jarige leeftijd is overleden rijst de vraag: hoe gaat dat in zijn werk?",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/bcYzvxiNQFK6GtY8cU2WhgBEoho=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02133421/021226ECO_2039339008_Buffett2.jpg"
-  },
-  "last": "Fri, 04 Dec 2026 10:20:00 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/wat-gebeurt-er-met-de-erfenis-van-warren-buffett-het-zal-nog-lastig-worden-zijn-miljarden-voor-2035-uit-te-geven-a4942854",
-  "pubDate": "Wed, 02 Dec 2026 13:43:38 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Wat gebeurt er met de erfenis van Warren Buffett? Het zal nog lastig worden zijn miljarden voor 2035 uit te geven"
- },
  "http://www.nrc.nl/4942855": {
   "categories": [
    "Binnenland"
@@ -2780,27 +2490,11 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Y_NiACHJ6NaFgjk6_mL0tQtUF_w=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18165824/271226BIN_2038800731_krimpen8.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/klemgereden-op-het-erf-hoe-boeren-lokaal-bestuur-in-de-houdgreep-nemen-bij-de-aanleg-van-natuur-a4942855",
   "pubDate": "Mon, 28 Dec 2026 05:30:00 +0100",
   "seen": "Mon, 28 Dec 2026 11:51:57 +0000",
   "title": "Klemgereden op het erf: hoe boeren lokaal bestuur in de houdgreep nemen bij de aanleg van natuur"
- },
- "http://www.nrc.nl/4942856": {
-  "categories": [
-   "Voorpagina"
-  ],
-  "description": "Het gaat om een 56-jarige man uit Deurne. Eerder werden al een man en een vrouw uit Drenthe aangehouden.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/rYwuGODuBSz7Edz0ets7OK2yZNo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02132418/021226VER_2039345479_.jpg"
-  },
-  "last": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/politie-houdt-derde-verdachte-aan-voor-saboteren-spoor-op-prinsjesdag-a4942856",
-  "pubDate": "Wed, 02 Dec 2026 13:31:10 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Politie houdt derde verdachte aan voor saboteren spoor op Prinsjesdag"
  },
  "http://www.nrc.nl/4942858": {
   "categories": [
@@ -2819,38 +2513,6 @@
   "seen": "Thu, 03 Dec 2026 19:39:46 +0000",
   "title": "Bestuur Bruna-moeder Audax wil de eigenaar op afstand zetten: ‘Er is natuurlijk wel wat aan de hand’"
  },
- "http://www.nrc.nl/4942866": {
-  "categories": [
-   "Economie"
-  ],
-  "description": "De NS heeft de afgelopen weken „een tiental” treinen uit de dienstregeling moeten halen omdat ze te vies waren om te rijden, zegt een woordvoerder tegen NRC.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/MnrXlGAzLk47v4daMAA9W2Se-r8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02130329/021226BUI_2039347947_.jpg"
-  },
-  "last": "Thu, 10 Dec 2026 04:17:10 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/tiental-ns-treinen-door-staking-te-vies-om-te-rijden-vakbond-fnv-vraagt-om-solidariteit-met-schoonmakers-a4942866",
-  "pubDate": "Wed, 02 Dec 2026 14:52:01 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "&#8216;Tiental&#8217; NS-treinen door staking te vies om te rijden, vakbond FNV vraagt om solidariteit met schoonmakers"
- },
- "http://www.nrc.nl/4942867": {
-  "categories": [
-   "Buitenland"
-  ],
-  "description": "De eilandengroep Bougainville blijft voorlopig een autonome regio binnen Papoea-Nieuw-Guinea. Het parlement in de hoofdstad Port Moresby verwierp woensdag een referendumuitslag uit 2019, toen bijna 98 procent van de bewoners voor onafhankelijkheid stemde.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/zTZUgR7DHz2VS-fqVnMoX7gFq5A=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02152201/021226BUI_2039337934_2.jpg"
-  },
-  "last": "Mon, 14 Dec 2026 15:48:39 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/papoea-nieuw-guinea-verwerpt-onafhankelijkheid-voor-autonome-regio-bougainville-maar-die-grondstoffenrijke-archipel-geeft-de-strijd-niet-op-a4942867",
-  "pubDate": "Wed, 02 Dec 2026 17:40:22 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Papoea-Nieuw-Guinea verwerpt onafhankelijkheid voor autonome regio Bougainville, maar die grondstoffenrijke archipel geeft de strijd niet op"
- },
  "http://www.nrc.nl/4942870": {
   "categories": [
    "Beste van NRC"
@@ -2867,22 +2529,6 @@
   "seen": "Sat, 12 Dec 2026 04:18:55 +0000",
   "title": "Een kwart eeuw Miljonair Fair: hoe de Nederlandse liefde voor luxe een podium kreeg"
  },
- "http://www.nrc.nl/4942871": {
-  "categories": [
-   "Binnenland"
-  ],
-  "description": "De rechtbank Amsterdam veroordeelt Maurice de Hond tot drie maanden voorwaardelijke celstraf wegens smaad rond de Deventer Moordzaak. Ook moet hij 10.000 euro schadevergoeding betalen aan Michael de J., alias de ‘klusjesman’.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/MoUtQ3eN_yQ_hB7lGCcRC6H_Yn0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02124250/021226BIN_2039338803_mauricedeh.jpg"
-  },
-  "last": "Wed, 09 Dec 2026 12:55:24 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/maurice-de-hond-hoeft-niet-de-cel-in-opiniepeiler-krijgt-voorwaardelijke-gevangenisstraf-van-3-maanden-a4942871",
-  "pubDate": "Wed, 02 Dec 2026 15:23:18 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "Maurice de Hond hoeft niet de cel in, opiniepeiler krijgt voorwaardelijke gevangenisstraf van 3 maanden"
- },
  "http://www.nrc.nl/4942872": {
   "categories": [
    "Binnenland"
@@ -2893,7 +2539,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/i7VpBLB6p2Mwnc896mLVCqqUcw8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/02155720/021226BIN_2039340665_ouders.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/02/ouders-en-scholen-vechten-conflicten-uit-tot-aan-de-rechtbank-misschien-moeten-we-serieuzer-nadenken-over-hoe-scholen-leren-omgaan-met-ouders-a4942872",
   "pubDate": "Wed, 02 Dec 2026 19:45:00 +0100",
   "seen": "Thu, 03 Dec 2026 19:39:46 +0000",
@@ -2963,22 +2609,6 @@
   "seen": "Thu, 03 Dec 2026 19:39:46 +0000",
   "title": "Fel debat in Tweede Kamer over nieuwe examenprogramma’s geschiedenis"
  },
- "http://www.nrc.nl/4942883": {
-  "categories": [
-   "Voorpagina"
-  ],
-  "description": "De Algemene Rekenkamer slaat alarm: miljoenen Nederlanders dreigen in de problemen te komen door de slechte cyberveiligheid van overheidsregisters.",
-  "enclosure": {
-   "length": "0",
-   "type": "image/jpeg",
-   "url": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
-  },
-  "last": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "link": "https://www.nrc.nl/nieuws/2026/12/02/de-nederlandse-overheid-is-zo-lek-als-een-mandje-in-het-nieuws-a4942883",
-  "pubDate": "Wed, 02 Dec 2026 16:30:00 +0100",
-  "seen": "Wed, 02 Dec 2026 17:34:45 +0000",
-  "title": "De Nederlandse overheid is zo lek als een mandje"
- },
  "http://www.nrc.nl/4942886": {
   "categories": [
    "Voorpagina"
@@ -3005,7 +2635,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/J0Rv9NkI2ZsJmztG_WPbT1rgqTM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/14162705/151226BUI_2039231571_4.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/bruggen-over-de-dnipro-houden-stand-ondanks-russische-aanvallen-ik-voel-elke-dag-mijn-gebouw-schudden-van-de-inslagen-a4942887",
   "pubDate": "Tue, 15 Dec 2026 13:57:08 +0100",
   "seen": "Wed, 16 Dec 2026 06:38:43 +0000",
@@ -3021,7 +2651,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/9iQ0jnBCDG81OUJkPQA2_KeetEQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/03101310/031226BUI_2039286877_lana.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/03/emiraatse-lana-nusseibeh-mogelijk-de-nieuwe-vn-chef-wat-is-de-rol-van-haar-land-bij-de-oorlog-in-soedan-a4942888",
   "pubDate": "Thu, 03 Dec 2026 19:22:31 +0100",
   "seen": "Fri, 04 Dec 2026 10:20:00 +0000",
@@ -3197,7 +2827,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oY0UF0ccQPpvBg3OrwE_XwL2fWs=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/07/gruyter-caroline-de-2019-01-c.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/04/politici-leg-aan-kiezers-uit-dat-het-buitenlandbeleid-hun-belangen-dient-a4942950",
   "pubDate": "Fri, 04 Dec 2026 19:45:00 +0100",
   "seen": "Fri, 04 Dec 2026 19:16:23 +0000",
@@ -3245,7 +2875,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/1pQhVeD_yvI4i3xGPrxYacOsXy8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21113246/211226BUI_2039287179_vn.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/21/machtige-landen-houden-vast-aan-hun-vetos-gevolg-de-vn-zitten-zonder-leider-a4942957",
   "pubDate": "Mon, 21 Dec 2026 22:29:53 +0100",
   "seen": "Tue, 22 Dec 2026 01:35:49 +0000",
@@ -3581,7 +3211,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/R9oNaCBaAFqGpzp7AJQEEadp2sw=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/04100507/b42b9693-eb4d-418b-9c5a-253ed754ae46.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/04/wat-gaat-er-gebeuren-met-character-ai-a4943020",
   "pubDate": "Fri, 04 Dec 2026 10:08:18 +0100",
   "seen": "Fri, 04 Dec 2026 10:20:00 +0000",
@@ -3709,7 +3339,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/FPkufQnNmZvf6wWxlT7ZtRDCiCQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/09152728/101226BUI_2039380041_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/met-drones-voor-de-middellange-afstand-slaat-oekraine-toe-achter-het-front-a4943047",
   "pubDate": "Wed, 16 Dec 2026 20:13:38 +0100",
   "seen": "Thu, 17 Dec 2026 06:13:13 +0000",
@@ -3773,7 +3403,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/pOzXGxy2unDHRyU-nY-lJq9HLLk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/06192932/061226BUI_2039435679_-meloni-en-lepen.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/06/op-het-partijfeest-van-premier-meloni-pleit-marine-le-pen-voor-een-europese-wedergeboorte-en-droomt-ze-van-de-macht-a4943064",
   "pubDate": "Sun, 06 Dec 2026 19:34:41 +0100",
   "seen": "Sun, 06 Dec 2026 19:22:09 +0000",
@@ -3869,7 +3499,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/jgnfLxyGhlE6Y6Nhpe7gcw78URQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/04171110/041226BUI_2039453386_staal.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/04/europa-wil-de-mazen-in-zijn-koolstofgrenstaks-dichten-flinke-klimaatwinst-a4943074",
   "pubDate": "Fri, 04 Dec 2026 17:25:24 +0100",
   "seen": "Mon, 07 Dec 2026 11:44:39 +0000",
@@ -3917,7 +3547,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eMDATulQv5IT1_XDgK9j9Kgqoko=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/6c04cea-Haagse%2520Zaken%2520-%2520Banner_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/05/kan-fvd-via-een-nieuwe-wet-straks-verboden-worden-a4943092",
   "pubDate": "Sat, 05 Dec 2026 05:30:00 +0100",
   "seen": "Sat, 05 Dec 2026 10:53:40 +0000",
@@ -4077,7 +3707,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/nZ_csvTTYB5x1gjpphrW8F8ebAg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/08162008/101226BOE_2039504609_kehlman.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/10/daniel-kehlmann-schreef-een-melige-satire-over-de-verdeling-van-afrika-door-de-koloniale-mogendheden-a4943133",
   "pubDate": "Thu, 10 Dec 2026 10:54:07 +0100",
   "seen": "Thu, 10 Dec 2026 19:53:55 +0000",
@@ -4205,7 +3835,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/LG3Ff9IOYlK6e2jtew2qTBe3MaY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/09/25105402/web-HP-Zitting-3_NIEUW_Panorama_advocaat-en-verdachte_Leonieke-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/13/een-tumultueuze-zaak-met-in-de-hoofdrol-twee-ruziende-fysiotherapeuten-met-cocaine-seks-adhd-en-ai-als-figuranten-a4943173",
   "pubDate": "Sun, 13 Dec 2026 19:45:00 +0100",
   "seen": "Mon, 14 Dec 2026 01:05:50 +0000",
@@ -4349,7 +3979,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/H8kf3F7nvIryPOgJ58iofi2V-qA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17091141/171226BUI_2038831064_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/21/buiten-slapen-bestrijd-je-niet-alleen-op-met-een-dak-boven-je-hoofd-weten-ze-in-engeland-het-is-altijd-een-optelsom-a4943204",
   "pubDate": "Mon, 21 Dec 2026 16:13:00 +0100",
   "seen": "Mon, 21 Dec 2026 19:11:56 +0000",
@@ -4445,7 +4075,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/KFqVFgy2VDca76-Ns-AEc94tfH4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/07150302/071226BIN_2039530855_aionderwijs.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/07/geen-verbod-van-ai-op-school-wel-beperkingen-het-mag-helpen-bij-het-leren-maar-niet-het-denkwerk-van-leerlingen-overnemen-a4943229",
   "pubDate": "Mon, 07 Dec 2026 16:00:00 +0100",
   "seen": "Tue, 08 Dec 2026 02:17:31 +0000",
@@ -4461,7 +4091,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/ivo4KkDwmoPVI6chnTfeTYLAik8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/09113621/101226MID_2039543114_BC_Fin-Pepper-Sweet-Sour-Memoir_Montage-Teruglezen.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/09/dit-boek-laat-zien-hoe-je-echt-verder-kunt-kijken-dan-alleen-steroptypen-a4943230",
   "pubDate": "Wed, 09 Dec 2026 13:03:43 +0100",
   "seen": "Thu, 10 Dec 2026 04:17:10 +0000",
@@ -4525,7 +4155,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/s8NN42UiPy6v_viW7mnzoaJ7-P8=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/f330ee3-Rubriek_KoningKijkt_WEB_HP_Duotoon.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/07/de-saaie-politiek-van-denemarken-die-willen-ze-in-den-haag-niet-a4943241",
   "pubDate": "Mon, 07 Dec 2026 15:45:54 +0100",
   "seen": "Tue, 08 Dec 2026 02:17:31 +0000",
@@ -4653,7 +4283,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/k9kuziMD-gB8U94CFgkTO_tgp6Y=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21152244/231226LEV_2037908173_32.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/wael-al-dahdouh-het-voelde-alsof-ik-de-dood-van-mijn-familie-kon-wreken-door-te-blijven-werken-a4943284",
   "pubDate": "Wed, 23 Dec 2026 19:45:00 +0100",
   "seen": "Thu, 24 Dec 2026 11:40:59 +0000",
@@ -4925,7 +4555,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/fnSyp-Y1fCGQ63nf50CXwXAwg3s=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/08192154/081226BIN_2039588404_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/08/ombudsman-kabinet-moet-alsnog-afghaanse-bewakers-toelaten-tot-nederland-a4943317",
   "pubDate": "Tue, 08 Dec 2026 19:43:55 +0100",
   "seen": "Wed, 09 Dec 2026 00:49:40 +0000",
@@ -5069,7 +4699,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/670RF9s0b3kjwHZgI86KE7gMzrM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/08171111/081226BIN_2039336504_jeugd3.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/09/ja-in-de-klas-wordt-gediscrimineerd-maar-mijn-leerkracht-doet-het-ook-zeggen-kinderen-tegen-de-kinderombudsman-a4943340",
   "pubDate": "Wed, 09 Dec 2026 06:00:00 +0100",
   "seen": "Wed, 09 Dec 2026 12:55:24 +0000",
@@ -5101,11 +4731,27 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/AsfRgfmnI_e2cpfXuQkJotZMuhM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/08161551/081226VER_2039598098_studentUM.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/08/geschorste-palestijnse-student-uit-gaza-mag-weer-plaatsnemen-in-maastrichtse-collegebanken-a4943343",
   "pubDate": "Tue, 08 Dec 2026 20:46:17 +0100",
   "seen": "Wed, 09 Dec 2026 00:49:40 +0000",
   "title": "Geschorste Palestijnse student uit Gaza mag weer plaatsnemen in Maastrichtse collegebanken"
+ },
+ "http://www.nrc.nl/4943345": {
+  "categories": [
+   "Economie"
+  ],
+  "description": "<p>In Nederland moet het elektriciteitsnet in rap tempo worden uitgebreid. Een nieuwe, moderne gestandaardiseerde mast moet daarbij helpen. </p>",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/kpJ1Dn8VdkXF38hwF73l0rirQDg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29115833/010127BUI_2039599174_moldau01.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/de-nieuwe-nederlandse-standaard-elektriciteitsmast-is-een-werkpaard-en-ligt-lekker-in-het-oog-dit-is-de-moderne-snel-te-bouwen-moldau-a4943345",
+  "pubDate": "Fri, 01 Jan 2027 19:16:00 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "De nieuwe Nederlandse standaard-elektriciteitsmast is een &#8216;werkpaard&#8217; en &#8216;ligt lekker in het oog&#8217;. Dit is de moderne, snel te bouwen Moldau"
  },
  "http://www.nrc.nl/4943350": {
   "categories": [
@@ -5437,7 +5083,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/notGAa2kTPrihA-yfhNa67d1wlg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/09120422/231226LEV_2037911417_-Campen-web-hp2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/thom-van-campen-ja-kijk-ik-ben-niet-de-politieagent-van-de-tweede-kamer-a4943411",
   "pubDate": "Wed, 23 Dec 2026 19:40:00 +0100",
   "seen": "Wed, 23 Dec 2026 23:13:27 +0000",
@@ -5517,7 +5163,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/X1-X3hQfGUztoemjtkU4k8v3tSk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/09130809/091226ECO_2039630003_digEuro.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/10/de-digitale-euro-komt-er-en-moet-europa-financieel-weerbaarder-maken-a4943423",
   "pubDate": "Thu, 10 Dec 2026 11:58:56 +0100",
   "seen": "Thu, 10 Dec 2026 19:53:55 +0000",
@@ -5533,7 +5179,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/67VE41wWnlza0YA4TEGsw0t7gD4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/11170224/111226WEE_2039604283_opening.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/11/het-beeld-dat-leerlingen-nu-krijgen-van-de-geschiedenis-is-gewoon-te-beperkt-a4943424",
   "pubDate": "Fri, 11 Dec 2026 17:00:00 +0100",
   "seen": "Sat, 12 Dec 2026 04:18:55 +0000",
@@ -5581,7 +5227,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/8UKiHP4JEWhr9NqMA4VOHblhA5w=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/09151343/091226BUI_2039628465_HandelEU01.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/09/met-een-noodknop-moet-europa-sneller-kunnen-terugslaan-tegen-buitenlandse-handelsdwang-a4943435",
   "pubDate": "Wed, 09 Dec 2026 16:06:26 +0100",
   "seen": "Thu, 10 Dec 2026 04:17:10 +0000",
@@ -5661,7 +5307,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/w_S4P9mTsn_BbD27QswHwKPk67k=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18115327/201226BUI_2039437162_10.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/20/in-het-ondergelopen-vluchtelingenkamp-was-een-natte-tent-de-enige-veilige-plek-voor-samir-5-a4943446",
   "pubDate": "Sun, 20 Dec 2026 12:37:22 +0100",
   "seen": "Mon, 21 Dec 2026 19:11:56 +0000",
@@ -5885,7 +5531,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Z5FJGKC62YrM0gOPZxGWLks1-L4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/09105737/161226ECO_2039385372_arbeidsmigrant.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/waarom-gaat-het-nog-steeds-zo-slecht-met-arbeidsmigranten-in-nederland-a4943498",
   "pubDate": "Wed, 23 Dec 2026 17:45:00 +0100",
   "seen": "Wed, 23 Dec 2026 17:57:15 +0000",
@@ -6029,7 +5675,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oY0UF0ccQPpvBg3OrwE_XwL2fWs=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/07/gruyter-caroline-de-2019-01-c.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/11/voer-de-druk-op-centrumrechts-op-a4943539",
   "pubDate": "Fri, 11 Dec 2026 19:45:00 +0100",
   "seen": "Sat, 12 Dec 2026 04:18:55 +0000",
@@ -6061,7 +5707,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/PF2L_fdpdWahijPOTPnm4uS6M9s=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/14094243/141226BUI_2039551487_reportage_Lisnard1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/14/hard-rechtse-burgemeester-lisnard-schudt-frans-veld-van-presidentskandidaten-op-kan-hij-de-extremen-verslaan-a4943543",
   "pubDate": "Mon, 14 Dec 2026 19:50:00 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -6109,7 +5755,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/WsR0k0-ViQRpZNBuZJFWZy-iZJg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/14181613/141226ECO_2039692075_Eurobiljet.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/14/vogels-en-gebouwen-dit-zijn-de-nieuwe-eurobiljetten-a4943547",
   "pubDate": "Mon, 14 Dec 2026 18:33:10 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -6125,7 +5771,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/HvRE5rJzQ2sYM9a5P6Dyku4ULTc=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/10161749/111226ECO_2039688105_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/11/de-krachtmeting-tussen-het-internationaal-recht-en-de-financiele-praktijk-is-voorlopig-nog-niet-beslist-a4943549",
   "pubDate": "Fri, 11 Dec 2026 07:00:00 +0100",
   "seen": "Fri, 11 Dec 2026 10:22:29 +0000",
@@ -6190,7 +5836,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/1VqQ1bzFwwfNMiargP2oDAzmqUs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/10194224/101226BUI_2039711231_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/10/het-nationaal-onderwijsmuseum-blijft-toch-open-tweede-kamer-verlengt-subsidie-a4943561",
   "pubDate": "Thu, 10 Dec 2026 21:10:28 +0100",
   "seen": "Fri, 11 Dec 2026 10:22:29 +0000",
@@ -6318,7 +5964,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/DroeeAvbh_IUyGlaORNt9zbiYR0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22142401/291226BUI_2038681215_trumpdef2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/ik-los-de-oorlog-in-oekraine-op-binnen-24-uur-trump-en-zijn-navolgers-brachten-bluf-terug-in-de-politieke-arena-a4943596",
   "pubDate": "Mon, 28 Dec 2026 19:56:00 +0100",
   "seen": "Wed, 30 Dec 2026 09:32:17 +0000",
@@ -6334,7 +5980,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/rA_yB2Ik3I9iFfVyg4pxsVbYB2Y=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16082946/171226BOE_2039731357_kenia.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/over-de-hele-wereld-kwamen-jongeren-in-2026-in-opstand-uit-welke-boeken-haalden-zij-hun-inspiratie-a4943599",
   "pubDate": "Thu, 17 Dec 2026 15:27:14 +0100",
   "seen": "Fri, 18 Dec 2026 16:21:50 +0000",
@@ -6350,7 +5996,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/er9lY9VM59chWG3wLz82Wc4ZNfY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15135747/171226BOE_2039732311_games.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/drie-opgestoken-vingers-het-verzetssymbool-uit-the-hunger-games-duikt-ook-op-buiten-de-fictie-tijdens-straatprotesten-a4943601",
   "pubDate": "Thu, 17 Dec 2026 14:36:00 +0100",
   "seen": "Fri, 18 Dec 2026 16:21:50 +0000",
@@ -6414,7 +6060,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/R8IkcJvoVUStqmUACGR6TMegE_U=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/11130141/111226BUI_2039730162_EUinc.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/11/wie-een-bedrijf-wil-oprichten-in-de-eu-loopt-tegen-een-bureaucratische-muur-op-en-die-is-niet-zo-eenvoudig-te-doorbreken-a4943615",
   "pubDate": "Fri, 11 Dec 2026 13:25:10 +0100",
   "seen": "Sat, 12 Dec 2026 04:18:55 +0000",
@@ -6542,7 +6188,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/adDDweMq_hchdF7vHyDnAaGik_c=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e9195f4-Roelants%252C%2520Carolien%25201280%2520x%2520768.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/droomdenken-over-irans-al-dan-niet-bom-a4943644",
   "pubDate": "Tue, 15 Dec 2026 15:30:00 +0100",
   "seen": "Wed, 16 Dec 2026 06:38:43 +0000",
@@ -6590,7 +6236,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/2P3a4lgOQIyFuET0YtEOjtnq_Jk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/14111135/111226WEE_2039754673_-6.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/een-mespuntje-speelruimte-a4943653",
   "pubDate": "Fri, 18 Dec 2026 11:11:00 +0100",
   "seen": "Fri, 18 Dec 2026 16:21:50 +0000",
@@ -6622,7 +6268,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eMDATulQv5IT1_XDgK9j9Kgqoko=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/6c04cea-Haagse%2520Zaken%2520-%2520Banner_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/12/neemt-den-haag-ai-voldoende-serieus-a4943667",
   "pubDate": "Sat, 12 Dec 2026 05:30:00 +0100",
   "seen": "Sat, 12 Dec 2026 19:52:37 +0000",
@@ -6878,7 +6524,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/14/kyiv-zet-zich-schrap-voor-de-vijfde-oorlogswinter-a4943724",
   "pubDate": "Mon, 14 Dec 2026 05:00:00 +0100",
   "seen": "Mon, 14 Dec 2026 15:48:39 +0000",
@@ -6990,7 +6636,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/gd2T9Ypb6H0I9dy4eUfFt2o9oyQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15135059/151226BUI_2039703408_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/onder-honderdduizenden-russen-die-europese-visa-kregen-was-een-vermoedelijke-saboteur-moeten-de-visumregels-strenger-a4943748",
   "pubDate": "Tue, 15 Dec 2026 14:34:36 +0100",
   "seen": "Wed, 16 Dec 2026 06:38:43 +0000",
@@ -7038,7 +6684,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/lfk8OzwhIYk6d_OcXBbBk2SqIe0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/14125656/141226ECO_2039831449_g2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/14/op-de-g20-top-in-miami-staat-handel-weer-centraal-a4943760",
   "pubDate": "Mon, 14 Dec 2026 13:05:34 +0100",
   "seen": "Mon, 14 Dec 2026 15:48:39 +0000",
@@ -7086,7 +6732,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/uV5AB2RK_cgGrBQFgZKZCtDYrgY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29151003/301226BUI_2039639700_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/het-scenario-waarin-ai-zonder-menselijke-tussenkomst-zijn-opvolgers-ontwikkelt-jaagt-silicon-valley-steeds-meer-angst-aan-a4943765",
   "pubDate": "Tue, 29 Dec 2026 16:58:10 +0100",
   "seen": "Tue, 29 Dec 2026 21:19:25 +0000",
@@ -7182,7 +6828,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/hh2BwYPReiGrg0FTARMAnyhOAJU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21150710/241226DEN_2037515530_publieketribune5.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/bart-67-zit-elke-week-op-de-publieke-tribune-van-de-tweede-kamer-al-jarenlang-pfff-hij-heeft-niks-gezegd-a4943781",
   "pubDate": "Wed, 23 Dec 2026 19:45:00 +0100",
   "seen": "Wed, 23 Dec 2026 23:13:27 +0000",
@@ -7214,7 +6860,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Mnod15bOVUZCMX0k3sbIY0O89wY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15081435/141226BUI_2039843292_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/14/jetten-europese-leiders-geven-poetin-heel-duidelijk-weerwoord-als-hij-inbelt-bij-g20-a4943787",
   "pubDate": "Mon, 14 Dec 2026 17:10:35 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -7230,7 +6876,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/6Nh-gmx5MaujrAkBzw3cUZMbobo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/14163940/141226BIN_2039846032_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/14/pas-later-begreep-ze-dat-een-van-de-aangehouden-leerlingen-een-klasgenoot-was-rustige-stille-jongen-a4943788",
   "pubDate": "Mon, 14 Dec 2026 19:21:28 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -7246,7 +6892,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/14/servie-rouwt-in-baric-staat-bijna-geen-huis-meer-overeind-in-het-nieuws-a4943789",
   "pubDate": "Mon, 14 Dec 2026 16:30:00 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -7262,7 +6908,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/s8NN42UiPy6v_viW7mnzoaJ7-P8=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/f330ee3-Rubriek_KoningKijkt_WEB_HP_Duotoon.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/14/mona-keijzer-wil-in-het-kerst-kamerkoor-op-de-bekkens-slaan-a4943798",
   "pubDate": "Mon, 14 Dec 2026 18:46:47 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -7294,7 +6940,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/qJ_s_6cxB4Ibx309cMqEBXt9uMo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/14231319/578777180.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/braziliaanse-inheemse-leider-raoni-overleden-streed-voor-de-amazone-a4943807",
   "pubDate": "Tue, 15 Dec 2026 02:24:36 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -7310,7 +6956,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/blaast-china-de-europese-industrie-omver-a4943818",
   "pubDate": "Tue, 15 Dec 2026 05:00:00 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -7342,7 +6988,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/DbQdueZzEuIX282RbK69eCRR9go=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15161021/151226BUI_2039863283_3.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/serviers-rouwen-en-doneren-bloed-en-goederen-na-ramp-met-explosievenfabriek-ik-kreeg-een-glimlach-op-mijn-gezicht-door-de-enorme-solidariteit-a4943821",
   "pubDate": "Tue, 15 Dec 2026 17:00:44 +0100",
   "seen": "Wed, 16 Dec 2026 06:38:43 +0000",
@@ -7358,7 +7004,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/1_AahGExGT9eBEAVYA9ulD8HCp8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15095135/151226BUI_2039863680_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/de-russische-president-poetin-spreekt-wereldleiders-toe-op-g20-maar-luistert-niet-naar-hun-antwoord-a4943822",
   "pubDate": "Tue, 15 Dec 2026 11:23:36 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -7390,7 +7036,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/HKpAMWTdnJPslQFX-uMmrVGSgDU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15135951/161226BUI_2039336094_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/19/vn-missie-unifil-gaat-na-bijna-vijftig-jaar-libanon-verlaten-en-maakt-daarmee-ruim-baan-voor-israelische-expansiepraktijken-a4943824",
   "pubDate": "Sat, 19 Dec 2026 17:22:49 +0100",
   "seen": "Sat, 19 Dec 2026 22:17:56 +0000",
@@ -7439,7 +7085,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/T_8RniF6rNtaB2xubt91oMpYeEE=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15101112/151226BUI_2039870052_-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/boeings-en-een-trump-tower-vs-sluiten-handelsdeals-met-india-en-vietnam-a4943831",
   "pubDate": "Tue, 15 Dec 2026 13:29:23 +0100",
   "seen": "Tue, 15 Dec 2026 12:47:46 +0000",
@@ -7471,7 +7117,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/25gp0qbh6x82YpwPRYrSVcVpznI=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15111353/151226BUI_2039872884_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/trump-stelt-turkse-president-erdogan-snelle-levering-van-f-35s-in-het-vooruitzicht-a4943838",
   "pubDate": "Tue, 15 Dec 2026 21:41:12 +0100",
   "seen": "Wed, 16 Dec 2026 18:05:47 +0000",
@@ -7503,7 +7149,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/c3tkpnuaCI-edZDMAohMJjSz1O8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21124109/231226BUI_2039287305_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/24/de-wijn-verdwijnt-van-de-italiaanse-lunchtafel-een-gematigde-consumptie-van-wijn-dat-is-onze-traditie-a4943842",
   "pubDate": "Thu, 24 Dec 2026 21:30:00 +0100",
   "seen": "Fri, 25 Dec 2026 14:52:59 +0000",
@@ -7679,7 +7325,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/CjMJEbZvF3plwtdJm5AkJevAv3w=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15135713/96e7ce98-b3c4-4e4a-98ad-415c849a2d29.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/het-amerikaanse-jaar-2026-in-cijfers-148-minuten-in-caracas-9-senaatszetels-en-3-tot-4-keer-seks-a4943859",
   "pubDate": "Tue, 15 Dec 2026 14:20:57 +0100",
   "seen": "Wed, 16 Dec 2026 06:38:43 +0000",
@@ -7759,11 +7405,27 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/w2qQhzpSeEmxrDkacaqMPCdvM1s=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21154517/211226WEE_2038434715_vissers4.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/voor-deze-jonge-urkers-is-de-zee-hun-leven-zelfs-wanneer-hun-kotter-vervaarlijk-kantelt-een-wijs-man-zei-ooit-word-nooit-zeeman-a4943869",
   "pubDate": "Tue, 29 Dec 2026 16:31:33 +0100",
   "seen": "Tue, 29 Dec 2026 21:19:25 +0000",
   "title": "Voor deze jonge Urkers is de zee hun leven. Zelfs wanneer hun kotter vervaarlijk kantelt. ‘Een wijs man zei ooit: word nooit zeeman’"
+ },
+ "http://www.nrc.nl/4943871": {
+  "categories": [
+   "Binnenland"
+  ],
+  "description": "<p>Sinds de Russische invasie op 24 februari 2022 is Nederland solidair met Oekraïne. Na bijna vijf jaar oorlog is de openlijke steun weggeëbd, maar op de achtergrond steken talloze vrijwilligers nog altijd de handen uit de mouwen. &#8222;Ik pik dit niet. Ik ga hier wat aan doen.&#8221;  </p>",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/-YmU4CAu9hHle_Xgo5UjbmzgxZM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28134628/010127WEE_2039117914_22.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/deze-onbaatzuchtige-nederlanders-helpen-oekraine-mensen-in-nood-help-je-a4943871",
+  "pubDate": "Fri, 01 Jan 2027 19:45:00 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "Deze onbaatzuchtige Nederlanders helpen Oekraïne: &#8216;Mensen in nood help je&#8217;"
  },
  "http://www.nrc.nl/4943873": {
   "categories": [
@@ -7823,7 +7485,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/CKnmKigoqOWD3Pm6WkT0qeWg5OQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15192840/151226ECO_2039878150_Heinen3.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/senaat-akkoord-met-nieuwe-box-3-regels-vanaf-2029-valt-het-gros-van-het-vermogen-onder-een-winstbelasting-a4943880",
   "pubDate": "Tue, 15 Dec 2026 20:36:27 +0100",
   "seen": "Wed, 16 Dec 2026 06:38:43 +0000",
@@ -7839,7 +7501,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Sh7zUstufLmwzGj0oM5-t-Wx7Zo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/15201318/151226BUI_2039883273_zonnestroom.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/15/huishoudens-gebruiken-slechts-een-klein-deel-van-hun-zonnestroom-zelf-en-geven-de-rest-aan-het-volle-stroomnet-a4943884",
   "pubDate": "Wed, 16 Dec 2026 00:30:00 +0100",
   "seen": "Wed, 16 Dec 2026 06:38:43 +0000",
@@ -7855,7 +7517,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/RBClNu_TbUsapfxw1nByGU3y-_M=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/01/krielaars-michel-online-homepage.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/waarom-de-afd-toch-in-de-traditie-van-de-aanjagers-van-de-duitse-rancune-past-a4943891",
   "pubDate": "Thu, 17 Dec 2026 10:46:57 +0100",
   "seen": "Thu, 17 Dec 2026 13:26:36 +0000",
@@ -7887,7 +7549,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/XmGfzwQ1EqWwyq4bb9uWbocJ_-g=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22125116/301226BIN_2039901837_WEB_ILLU_Faah_Lotte-Dijkstra.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/van-juichvertraging-tot-faah-dit-waren-de-opvallendste-woorden-van-2026-a4943910",
   "pubDate": "Wed, 30 Dec 2026 19:45:00 +0100",
   "seen": "Wed, 30 Dec 2026 23:45:51 +0000",
@@ -7903,7 +7565,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/5UgE43IOPgxkmYkRoOK4-9_f97s=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16095713/161226BUI_2039907246_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/voor-trump-zijn-andere-leiders-figuranten-in-zijn-g20-theater-a4943911",
   "pubDate": "Wed, 16 Dec 2026 04:35:53 +0100",
   "seen": "Wed, 16 Dec 2026 06:38:43 +0000",
@@ -7919,7 +7581,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/SnmUjjNyQFwf8LHFxgc0_IkAq9c=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/c3ae4b3-Wereldzaken_Item.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/hoeveel-hebben-de-wereldwijde-gen-z-protesten-met-elkaar-te-maken-a4943913",
   "pubDate": "Wed, 16 Dec 2026 05:00:00 +0100",
   "seen": "Wed, 16 Dec 2026 18:05:47 +0000",
@@ -8031,7 +7693,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/MUPs5DRb71r-vu99bSnll8_et1c=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16103519/161226BUI_2039919197_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/hongarije-en-slowakije-importeren-nog-steeds-russisch-gas-en-betalen-er-meer-voor-a4943924",
   "pubDate": "Wed, 16 Dec 2026 11:52:58 +0100",
   "seen": "Wed, 16 Dec 2026 18:05:47 +0000",
@@ -8047,7 +7709,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/qKGp5A6f-fI62m1uU0xdD3dYu1g=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16120052/161226VER_2039918464_Servie.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/verwoeste-servische-explosievenfabriek-had-een-sleutelrol-in-de-europese-defensie-industrie-munitie-maken-wordt-lastiger-en-duurder-a4943925",
   "pubDate": "Wed, 16 Dec 2026 14:13:46 +0100",
   "seen": "Wed, 16 Dec 2026 18:05:47 +0000",
@@ -8063,7 +7725,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/UxRsjK835ZwkJSJLwoq6jVvZXtU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22120007/231226BUI_2038448371_WEB_HP_ILLU_Iran1_Jay-Wijntje.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/waarom-gaat-iedereen-gewoon-door-met-zijn-leven-hoe-de-hoop-in-iran-uitliep-op-verbittering-a4943926",
   "pubDate": "Wed, 30 Dec 2026 16:00:00 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -8095,7 +7757,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/RTdYCZf99Q0e-VBTlpWX_2NM4WA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16161849/1080.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/wat-ik-leerde-van-de-verenigde-staten-door-te-reizen-zonder-rijbewijs-a4943929",
   "pubDate": "Tue, 22 Dec 2026 17:00:00 +0100",
   "seen": "Tue, 22 Dec 2026 16:57:12 +0000",
@@ -8111,7 +7773,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/MbXS-yDObeZ_6KuQVk5H_wVjQ5U=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16113421/161226ECO_2039922228_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/co2-uitstoot-van-de-industrie-in-nederland-en-zeven-andere-europese-landen-vooral-omlaag-door-fabriekssluitingen-a4943930",
   "pubDate": "Wed, 16 Dec 2026 15:37:25 +0100",
   "seen": "Wed, 16 Dec 2026 18:05:47 +0000",
@@ -8143,7 +7805,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/G-ZQnwu0tK92AKx0Ju3G0iF0xno=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16120703/161226BUI_2039913731_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/de-band-tussen-xi-en-trump-is-goed-blijkt-bij-historische-ontmoeting-in-florida-de-band-tussen-de-vs-en-china-blijft-gespannen-a4943932",
   "pubDate": "Wed, 16 Dec 2026 13:35:53 +0100",
   "seen": "Wed, 16 Dec 2026 18:05:47 +0000",
@@ -8223,7 +7885,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/usXr7ABC0-rWj0PdGmnRaxV1Dqs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16132857/161226DEN_2039914475_adriaansens.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/micky-adriaansens-wordt-vvd-lijstrekker-voor-de-eerste-kamer-uitslag-na-polariserende-verkiezing-a4943948",
   "pubDate": "Wed, 16 Dec 2026 14:48:51 +0100",
   "seen": "Wed, 16 Dec 2026 18:05:47 +0000",
@@ -8255,7 +7917,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/RVdgl0OvbxHmQ8pGKI1IJJURe78=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16202432/161226DEN_2039914632_AiDebat02.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/in-het-eerste-debat-over-ai-zijn-kamerleden-opvallend-eensgezind-in-hun-kritiek-op-het-gebrek-aan-regie-a4943956",
   "pubDate": "Wed, 16 Dec 2026 20:59:44 +0100",
   "seen": "Thu, 17 Dec 2026 00:19:27 +0000",
@@ -8335,7 +7997,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/AZmJNQ5Y7EU0eQS9rhMfKZO6TkU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16173708/161226BIN_2039877514_leraar.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/lerarentekort-op-basisscholen-wordt-opnieuw-kleiner-terwijl-het-gebrek-in-het-voortgezet-onderwijs-juist-toeneemt-a4943963",
   "pubDate": "Thu, 17 Dec 2026 14:00:00 +0100",
   "seen": "Thu, 17 Dec 2026 13:26:36 +0000",
@@ -8351,7 +8013,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/LG3Ff9IOYlK6e2jtew2qTBe3MaY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/09/25105402/web-HP-Zitting-3_NIEUW_Panorama_advocaat-en-verdachte_Leonieke-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/was-het-echt-een-bommenfabriekje-in-de-woning-van-richard-in-aalsmeer-ik-heb-niemand-kwaad-gedaan-ik-ben-nu-eenmaal-dol-op-vuurwerk-a4943965",
   "pubDate": "Mon, 28 Dec 2026 15:12:05 +0100",
   "seen": "Mon, 28 Dec 2026 22:42:05 +0000",
@@ -8359,7 +8021,8 @@
  },
  "http://www.nrc.nl/4943966": {
   "categories": [
-   "Buitenland"
+   "Buitenland",
+   "Voorpagina"
   ],
   "description": "Duitsland wordt al jaren getroffen door een reeks soms gewelddadige sabotageacties door Rusland. Een nieuwe inlichtingenwet moet de geheime diensten, die tot nu vrij machteloos waren, de bevoegdheden geven om terug te slaan.",
   "enclosure": {
@@ -8367,7 +8030,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/OoQsZBmK8KJnN1HPl9RxIuDLEtk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/23125523/311226BUI_2039934609_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/duitse-inlichtingendiensten-worden-door-nieuwe-wet-slagvaardiger-we-moeten-de-tegenstander-duidelijk-maken-als-je-dit-blijft-doen-zal-het-consequenties-hebben-a4943966",
   "pubDate": "Wed, 30 Dec 2026 19:30:00 +0100",
   "seen": "Fri, 01 Jan 2027 11:25:32 +0000",
@@ -8447,7 +8110,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/terugblik-op-de-g20-jetten-poetin-en-de-grote-trump-show-in-het-nieuws-a4943972",
   "pubDate": "Wed, 16 Dec 2026 16:30:00 +0100",
   "seen": "Wed, 16 Dec 2026 18:05:47 +0000",
@@ -8463,7 +8126,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/0dQcj2o9v7odNNBD-eFL-cDy5Bo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17090636/171226ECO_2039944999_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/belastingdienst-wil-voorrang-op-het-stroomnet-met-datacenter-maar-is-niet-transparant-over-eigen-verbruik-a4943978",
   "pubDate": "Thu, 17 Dec 2026 17:03:03 +0100",
   "seen": "Thu, 17 Dec 2026 19:06:39 +0000",
@@ -8479,7 +8142,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/VijpcO5si8JYBGZFvJM6MYbTiXw=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16223114/161226BUI_2039542488_VN03.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/16/vn-zijn-het-niet-eens-over-een-nieuwe-leider-mogelijk-komt-er-een-waarnemer-a4943989",
   "pubDate": "Wed, 16 Dec 2026 22:35:23 +0100",
   "seen": "Thu, 17 Dec 2026 00:19:27 +0000",
@@ -8559,7 +8222,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/_t_oeeiN8aYH8zv4c-6WTV82oj0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17105855/171226ECO_2039828003_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/ecb-rente-gaat-voor-de-derde-keer-dit-jaar-omhoog-naar-275-procent-a4944010",
   "pubDate": "Thu, 17 Dec 2026 14:23:08 +0100",
   "seen": "Thu, 17 Dec 2026 13:26:36 +0000",
@@ -8623,7 +8286,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/q7XHU4jdra97dMA2KOxOBfJSCk0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17092656/171226BUI_2039962630_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/filippijnse-senaat-stemt-voor-de-afzetting-van-vicepresident-sara-duterte-a4944016",
   "pubDate": "Thu, 17 Dec 2026 10:41:05 +0100",
   "seen": "Thu, 17 Dec 2026 13:26:36 +0000",
@@ -8655,7 +8318,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/lyuz3hW09-_s1YiN6prJOv0Okn8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17135029/171226BUI_2039967842_Oekraine.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/oekraine-meldt-opnieuw-vondst-van-nucleair-materiaal-in-russische-munitie-waarschuwt-voor-langetermijngevolgen-voor-mensen-en-milieu-a4944027",
   "pubDate": "Thu, 17 Dec 2026 14:27:23 +0100",
   "seen": "Thu, 17 Dec 2026 19:06:39 +0000",
@@ -8687,7 +8350,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/rpnPSbGArHFHdLBmaWS6HJRfmmw=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17102427/171226BUI_2039968197_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/na-de-amerikaanse-kater-krijgt-zelensky-een-warme-ontvangst-in-brussel-met-een-stap-richting-toetreding-a4944032",
   "pubDate": "Thu, 17 Dec 2026 15:48:00 +0100",
   "seen": "Thu, 17 Dec 2026 19:06:39 +0000",
@@ -8735,7 +8398,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/QBxncCi8xCpDePDkr8cNOOhkMjs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17160207/171226BUI_2039972734_Blauwhelmen01.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/nepal-wil-onderzoek-naar-dood-van-vier-blauwhelmen-bij-israelische-aanval-op-vn-missie-in-zuid-syrie-a4944037",
   "pubDate": "Thu, 17 Dec 2026 19:55:00 +0100",
   "seen": "Thu, 17 Dec 2026 22:53:23 +0000",
@@ -8751,7 +8414,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/keodRGRb6Her2mobvjt2n8BkFoM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17214940/171226BUI_2039537196_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/in-nvidia-schandaal-behaagt-minister-lutnick-zijn-baas-trump-nog-maar-het-congres-ruikt-bloed-a4944038",
   "pubDate": "Thu, 17 Dec 2026 22:13:33 +0100",
   "seen": "Thu, 17 Dec 2026 22:53:23 +0000",
@@ -8815,7 +8478,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oCJuL5emNSQpfUDW4-qIChDLuEg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17133818/171226DEN_2039979903_Stikstof.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/eerste-belangrijke-stikstofwet-heeft-ondanks-veel-politiek-gedoe-een-meerderheid-a4944048",
   "pubDate": "Thu, 17 Dec 2026 22:32:58 +0100",
   "seen": "Thu, 17 Dec 2026 22:53:23 +0000",
@@ -8831,11 +8494,27 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/-t0HZsquE8dgCiJppzqUGKubXeo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17183426/171226BUI_2039968514_3.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/17/epstein-affaire-dringt-trump-verder-in-het-defensief-congres-vernietigt-met-overmacht-zijn-veto-tegen-ruimere-vrijgave-van-documenten-a4944050",
   "pubDate": "Thu, 17 Dec 2026 19:50:56 +0100",
   "seen": "Thu, 17 Dec 2026 19:06:39 +0000",
   "title": "Epstein-affaire dringt Trump verder in het defensief: Congres vernietigt met overmacht zijn veto tegen ruimere vrijgave van documenten"
+ },
+ "http://www.nrc.nl/4944051": {
+  "categories": [
+   "Economie"
+  ],
+  "description": "<p>De elektrische bussenbouwer was ooit veelbelovend op het gebied van emissievrij busvervoer. Te optimistische beloftes,  geldverkwisting en talloze vertrokken bestuurders hebben het bedrijf aan de rand van de afgrond gebracht. Met een bijzondere rol voor oprichter Peter Bijvelds. „Peter loopt eigenlijk alleen maar in de weg.”</p>",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/YIzyelBZrBL_Fzgjv3OPPmj000E=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29113045/010127ECO_2039440901_bus1.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/de-oprichter-van-ebusco-zit-groot-succes-in-de-weg-hoe-het-zo-mis-kon-gaan-met-de-bussenbouwer-een-normaal-bedrijf-was-allang-failliet-gegaan-a4944051",
+  "pubDate": "Fri, 01 Jan 2027 14:26:07 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "De oprichter van Ebusco zit groot succes in de weg. Hoe het zo mis kon gaan met de bussenbouwer. &#8216;Een normaal bedrijf was allang failliet gegaan&#8217;"
  },
  "http://www.nrc.nl/4944052": {
   "categories": [
@@ -8991,7 +8670,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/dLEfZvprSeQhbTv90SGAsy1jWv4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/17190317/181226ECO_2039976289_-1-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/china-wil-graag-meer-toeristen-maar-de-internetcensor-maakt-het-bezoekers-lastig-a4944076",
   "pubDate": "Fri, 18 Dec 2026 07:00:00 +0100",
   "seen": "Fri, 18 Dec 2026 09:50:16 +0000",
@@ -9055,7 +8734,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/LG3Ff9IOYlK6e2jtew2qTBe3MaY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/09/25105402/web-HP-Zitting-3_NIEUW_Panorama_advocaat-en-verdachte_Leonieke-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/20/ik-zat-te-kloten-vond-mezelf-grappig-zegt-stijn-die-op-tiktok-een-aanslag-aankondigde-op-het-amsterdamse-festival-op-de-ring-a4944103",
   "pubDate": "Sun, 20 Dec 2026 19:45:00 +0100",
   "seen": "Sun, 20 Dec 2026 22:32:52 +0000",
@@ -9071,7 +8750,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/PiHfSp3J7ERNwdcqmrZaYWBYSeA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18162545/Stellinga_Mensen-Maatschappij_WEB_ILLU_Zo-simpel-is-het-niet_Leonieke-Fontijn.webp"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/minder-regeldruk-klinkt-goed-totdat-het-geld-kost-a4944105",
   "pubDate": "Fri, 18 Dec 2026 18:40:00 +0100",
   "seen": "Fri, 18 Dec 2026 21:13:58 +0000",
@@ -9167,7 +8846,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/bP8z7k6v27YNYmpfW45K2_eWsRQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18165522/181226BUI_2039935304_Shell.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/shell-hoeft-uitstoot-niet-met-concreet-percentage-te-verlagen-toch-is-een-advies-aan-de-hoge-raad-ook-een-opsteker-voor-milieudefensie-a4944115",
   "pubDate": "Fri, 18 Dec 2026 18:00:14 +0100",
   "seen": "Fri, 18 Dec 2026 21:13:58 +0000",
@@ -9199,7 +8878,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/ioEK62Fr3FLt78nN-h0tKqykUXM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18094128/181226ECO_2040013926_economie.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/dnb-schat-economische-groei-nederland-hoger-in-dan-voorheen-dankzij-gestegen-export-de-inflatie-is-wel-hardnekkig-a4944117",
   "pubDate": "Fri, 18 Dec 2026 11:30:51 +0100",
   "seen": "Fri, 18 Dec 2026 16:21:50 +0000",
@@ -9215,7 +8894,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/_BTb32jeimpMf9_Iq6LSDL9mL_k=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18133150/181226BIN_2040016299_tud.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/tu-delft-meldt-diefstal-van-onderzoeksdata-bij-gerichte-hack-een-ander-land-is-vermoedelijk-de-boosdoener-a4944118",
   "pubDate": "Fri, 18 Dec 2026 14:38:10 +0100",
   "seen": "Fri, 18 Dec 2026 16:21:50 +0000",
@@ -9231,7 +8910,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oY0UF0ccQPpvBg3OrwE_XwL2fWs=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/07/gruyter-caroline-de-2019-01-c.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/vertrek-exit-uitchecken-engagement-is-veel-beter-a4944119",
   "pubDate": "Fri, 18 Dec 2026 17:20:00 +0100",
   "seen": "Fri, 18 Dec 2026 16:21:50 +0000",
@@ -9263,7 +8942,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/DTOdeE9KBs01JpO3zn1UG3a9QAg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18120751/181226BUI_2039980589_AustralieAntisemitisme01.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/australisch-rapport-over-antisemitisme-aanslag-bondi-beach-was-niet-te-voorkomen-a4944122",
   "pubDate": "Fri, 18 Dec 2026 12:48:50 +0100",
   "seen": "Fri, 18 Dec 2026 16:21:50 +0000",
@@ -9343,7 +9022,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/WR7N9iFMkUV-olNQbZajSstn9W8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18145051/181226BUI_2040031347_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/de-europese-unie-is-een-chronisch-onderbelicht-machtsbolwerk-a4944141",
   "pubDate": "Fri, 18 Dec 2026 15:18:44 +0100",
   "seen": "Mon, 21 Dec 2026 19:11:56 +0000",
@@ -9375,7 +9054,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/TLTVmHKrM0PQFeqB8uTep9dVwb4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22124602/010127BUI_2040016067_guterres01.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/onder-secretaris-generaal-antonio-guterres-brokkelden-invloed-en-reputatie-van-de-vn-af-met-dank-aan-de-grootmachten-a4944143",
   "pubDate": "Wed, 30 Dec 2026 19:00:00 +0100",
   "seen": "Thu, 31 Dec 2026 06:48:59 +0000",
@@ -9423,7 +9102,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/trump-opnieuw-in-het-defensief-om-epstein-dossier-in-het-nieuws-2-a4944151",
   "pubDate": "Fri, 18 Dec 2026 16:30:00 +0100",
   "seen": "Fri, 18 Dec 2026 16:21:50 +0000",
@@ -9439,7 +9118,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Itstujoc6M_ZAaX2Lg2Mys9c0Tk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18175241/181226DEN_2040043689_destinus.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/18/ministerie-van-defensie-wijst-wapenindustrie-op-humanitair-oorlogsrecht-a4944162",
   "pubDate": "Fri, 18 Dec 2026 20:17:29 +0100",
   "seen": "Fri, 18 Dec 2026 21:13:58 +0000",
@@ -9455,7 +9134,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/yrKgL0R2Im5ueRKqEKuJLxv91Z4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/18184631/f5a452e0-5559-4e96-903f-dd3540d1ba4d.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/21/gaat-nederland-nog-verder-achterlopen-in-het-bevorderen-van-vrouwenemancipatie-a4944163",
   "pubDate": "Mon, 21 Dec 2026 08:57:50 +0100",
   "seen": "Mon, 21 Dec 2026 09:15:50 +0000",
@@ -9487,7 +9166,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eMDATulQv5IT1_XDgK9j9Kgqoko=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/6c04cea-Haagse%2520Zaken%2520-%2520Banner_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/19/haagse-zaken-xxl-de-grote-terugblikshow-2026-a4944176",
   "pubDate": "Sat, 19 Dec 2026 05:30:00 +0100",
   "seen": "Sat, 19 Dec 2026 06:28:00 +0000",
@@ -9701,6 +9380,22 @@
   "seen": "Sun, 20 Dec 2026 18:35:28 +0000",
   "title": "Gelovigen Sint-Servaasbasiliek – en de deken zelf – worstelen met misbruik. ‘Ik heb getwijfeld of ik zou gaan. Ik ben er toch’"
  },
+ "http://www.nrc.nl/4944212": {
+  "categories": [
+   "Binnenland"
+  ],
+  "description": "<p>De gezondheid van toch al kwetsbare ouderen holt vaak achteruit zodra ze in het ziekenhuis belanden. Ziekenhuizen in Den Haag en Leiden proberen ouderen zoveel mogelijk thuis te houden na een 112-melding. &#8222;Ik geloof hier echt heilig in.&#8221;</p>",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/hPrxgPlbI41hY2Tq5E6As4hVdEA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/24152953/010127WEE_2039878423_ouderenzorg2.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/in-sommige-regios-neemt-de-ambulance-ouderen-als-het-even-kan-niet-mee-naar-het-ziekenhuis-a4944212",
+  "pubDate": "Fri, 01 Jan 2027 19:45:00 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "In sommige regio&#8217;s neemt de ambulance ouderen als het even kan niet mee naar het ziekenhuis"
+ },
  "http://www.nrc.nl/4944215": {
   "categories": [
    "Economie"
@@ -9727,7 +9422,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/wu2eD9FMqwxXHFw8EkwHQPTELAk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/20205801/201226BUI_2040088512_schildertenhove.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/20/twee-kamerleden-groep-markuszower-verlaten-fractie-en-stappen-over-naar-partij-van-mona-keijzer-a4944228",
   "pubDate": "Sun, 20 Dec 2026 21:47:18 +0100",
   "seen": "Sun, 20 Dec 2026 22:32:52 +0000",
@@ -9775,7 +9470,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/ilNnbMMlTbGPbH6icIBoG62WHiM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/24105856/271226BUI_2039934520_HybrideOorlog01.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/26/ruslands-hybride-acties-moeten-steun-voor-oekraine-ondergraven-en-de-eigen-militaire-zwakte-verhullen-a4944242",
   "pubDate": "Sat, 26 Dec 2026 14:33:56 +0100",
   "seen": "Sat, 26 Dec 2026 19:28:02 +0000",
@@ -9791,7 +9486,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/mK5U1CuGGRic5Z1Eo4_h1LZgU7s=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21103509/221226BUI_2039743936_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/21/honderdduizenden-afghanen-keren-terug-uit-pakistan-naar-een-vaderland-dat-ze-nauwelijks-kennen-a4944244",
   "pubDate": "Mon, 21 Dec 2026 13:44:32 +0100",
   "seen": "Mon, 21 Dec 2026 19:11:56 +0000",
@@ -9807,7 +9502,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/bqdqpND8AWYZZBAhAaMHpRXZFlc=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21160144/221226BUI_2038448532_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/tien-maanden-oorlog-tegen-iran-brachten-grote-veranderingen-maar-niet-die-waarop-israel-en-de-vs-hoopten-a4944245",
   "pubDate": "Wed, 23 Dec 2026 16:45:00 +0100",
   "seen": "Thu, 24 Dec 2026 11:40:59 +0000",
@@ -9839,7 +9534,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/yPBOGcyFc413McsRlQcwolsQN6w=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21121944/211226BUI_2040100642_-1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/21/zitten-de-russen-achter-de-explosie-in-servie-sterke-beweringen-maar-weinig-bewijzen-doen-de-ronde-over-de-oorzaak-van-de-ontploffing-a4944255",
   "pubDate": "Mon, 21 Dec 2026 16:48:09 +0100",
   "seen": "Mon, 21 Dec 2026 19:11:56 +0000",
@@ -9855,7 +9550,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/bJUGM9TuoQ2SounlAr2d0qOL2pg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21103834/241226ECO_2040099497_-web-hp.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/met-5-400-euro-achterstand-raakt-de-debiteur-zijn-woning-kwijt-a4944260",
   "pubDate": "Tue, 22 Dec 2026 14:37:58 +0100",
   "seen": "Tue, 22 Dec 2026 16:57:12 +0000",
@@ -9871,7 +9566,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/T5v-zs38Nckc1rCAWxvdhGBXV2w=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/23140906/web-231226ECO_2039554309_ILLU_Kerstessay-Maarten-Schinkel_Hanneke-Rozemuller-2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/de-hond-die-niet-blafte-in-dit-crisisjaar-gaf-de-economie-geen-krimp-a4944267",
   "pubDate": "Wed, 23 Dec 2026 17:30:00 +0100",
   "seen": "Wed, 23 Dec 2026 17:57:15 +0000",
@@ -9887,7 +9582,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/IOZ563cKfl3d-dsaiSQPIXdb_Rk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21115004/231226ECO_2040111702_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/ik-heb-net-voor-al-mijn-mentorleerlingen-een-kerstkaart-getekend-a4944268",
   "pubDate": "Wed, 23 Dec 2026 16:30:00 +0100",
   "seen": "Wed, 23 Dec 2026 17:57:15 +0000",
@@ -9919,7 +9614,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/jJAgfqZfFisvLIK9bXLJTOWENuE=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22154319/221226BIN_2040105312_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/om-rectificeert-interview-met-fraudeofficier-wegens-beschuldiging-van-corruptie-aan-adres-van-israelische-miljardair-a4944279",
   "pubDate": "Tue, 22 Dec 2026 16:22:18 +0100",
   "seen": "Tue, 22 Dec 2026 16:57:12 +0000",
@@ -9973,6 +9668,22 @@
   "seen": "Tue, 22 Dec 2026 01:35:49 +0000",
   "title": "Ook Amerikaans Huis van Afgevaardigden akkoord met exportregels chipmachines"
  },
+ "http://www.nrc.nl/4944285": {
+  "categories": [
+   "Den Haag"
+  ],
+  "description": "<p>2027 is in Nederland een verkiezingsjaar, met Provinciale Staten- en waterschapsverkiezingen in maart en Eerste Kamer-verkiezingen in mei. Wat staat er op het spel?</p>",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/dr4h_P9ZFIPGCOvhHMAdvkblGh4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29120602/291226BIN_2039602929_1.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/verkiezingsjaar-2027-kan-de-politieke-verhoudingen-weer-opschudden-a4944285",
+  "pubDate": "Fri, 01 Jan 2027 19:45:00 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "Verkiezingsjaar 2027 kan de politieke verhoudingen weer opschudden"
+ },
  "http://www.nrc.nl/4944289": {
   "categories": [
    "Economie"
@@ -10021,6 +9732,22 @@
   "seen": "Mon, 21 Dec 2026 19:11:56 +0000",
   "title": "Verdachten van verijdelde aanslag op Iraanse activist Siamak Tahmasbi veroordeeld tot 20 jaar cel"
  },
+ "http://www.nrc.nl/4944298": {
+  "categories": [
+   "Economie"
+  ],
+  "description": "<p>Gewoon gezond eten is niet meer genoeg. De moderne mens wil geconcentreerd werken, fanatiek sporten, z’n darmtuintje onderhouden en optimaal slapen. De voedingsindustrie belooft daarbij te helpen. <em>NRC</em> gaat op trendsafari in de supermarkt.</p>",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/MTMvePTCcFuOe2Ocf6kZEV3gWmw=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/30144821/010127ECO_2039827205_functionalfood01.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/de-supermarkt-verkoopt-alles-voor-de-betere-versie-van-jezelf-a4944298",
+  "pubDate": "Fri, 01 Jan 2027 18:22:00 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "De supermarkt verkoopt alles voor de betere versie van jezelf"
+ },
  "http://www.nrc.nl/4944311": {
   "categories": [
    "Economie"
@@ -10064,7 +9791,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/QMeRSLtvTxb7CQZfYIWSKMNnTmQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/08123318/231226BIN_2039532909_eman.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/voor-nederland-is-de-relatie-met-de-eilanden-vooral-een-erfenis-uit-het-verleden-we-hebben-een-nieuwe-reason-why-voor-het-koninkrijk-nodig-a4944359",
   "pubDate": "Wed, 30 Dec 2026 19:55:00 +0100",
   "seen": "Wed, 30 Dec 2026 23:45:51 +0000",
@@ -10080,7 +9807,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/pyUeGki0gsAXNtWqlHMVnOfByh0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28105654/301226WEE_2039630997_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/ook-met-vuurwerkverbod-zet-de-spoedzorg-zich-schrap-met-oud-en-nieuw-alcoholslachtoffers-kosten-het-meeste-werk-a4944361",
   "pubDate": "Wed, 30 Dec 2026 19:50:00 +0100",
   "seen": "Wed, 30 Dec 2026 23:45:51 +0000",
@@ -10192,7 +9919,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/ynRcdOxxZi4rmi9NbW1jAeyS53Y=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22150802/221226BUI_2040107197_-2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/gespannen-sfeer-in-israel-na-anti-regeringsprotesten-en-gewelddadige-rellen-tegen-palestijnen-a4944405",
   "pubDate": "Tue, 22 Dec 2026 15:48:11 +0100",
   "seen": "Tue, 22 Dec 2026 16:57:12 +0000",
@@ -10208,7 +9935,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/VS-m6e8OuPSKK41j4fBgcRv6t6s=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22165539/241226BIN_2039838476_hp.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/meer-recidive-en-maatschappelijke-schade-waarom-zou-je-dat-willen-a4944406",
   "pubDate": "Tue, 29 Dec 2026 12:33:42 +0100",
   "seen": "Tue, 29 Dec 2026 13:41:39 +0000",
@@ -10224,7 +9951,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eYZ-757gr50dwjwxRiwSUx1YW94=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/23154359/231226BUI_2040150087_-deze1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/servie-kiest-zondag-een-nieuwe-president-temidden-van-speculaties-over-de-ontplofte-munitiefabriek-a4944412",
   "pubDate": "Wed, 23 Dec 2026 16:30:11 +0100",
   "seen": "Thu, 24 Dec 2026 11:40:59 +0000",
@@ -10256,7 +9983,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/8tbvZXd3oXrrIfVh5MkErhtrRIY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22120152/221226BUI_2040154101_merz2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/bondskanselier-merz-blokkeert-werkgroep-over-afd-verbod-vreest-juist-averechts-effect-a4944422",
   "pubDate": "Tue, 22 Dec 2026 12:11:25 +0100",
   "seen": "Tue, 22 Dec 2026 16:57:12 +0000",
@@ -10288,7 +10015,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/sesCkf_Km0Woq5h4yYhUgr5Gdxo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22120322/221226BUI_2040157557_China.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/china-dreigt-met-tegenmaatregelen-na-aannemen-match-act-a4944434",
   "pubDate": "Tue, 22 Dec 2026 12:11:42 +0100",
   "seen": "Tue, 22 Dec 2026 16:57:12 +0000",
@@ -10320,7 +10047,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oY0UF0ccQPpvBg3OrwE_XwL2fWs=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/07/gruyter-caroline-de-2019-01-c.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/wie-zegt-dat-dit-geen-oorlog-is-hallucineert-a4944438",
   "pubDate": "Wed, 23 Dec 2026 13:26:31 +0100",
   "seen": "Wed, 23 Dec 2026 17:57:15 +0000",
@@ -10353,7 +10080,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/0yCRxor0VkdsA5oVwP21i-svELA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28093424/010127ECO_2040154329_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2027/01/01/een-gelukkig-2027-o-ja-het-wordt-allemaal-wel-wat-duurder-a4944443",
   "pubDate": "Fri, 01 Jan 2027 11:00:00 +0100",
   "seen": "Fri, 01 Jan 2027 11:25:32 +0000",
@@ -10449,7 +10176,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/yOhxh-L7nuat_6LI5Zsrcsm_JBQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22145024/221226VER_2040168089_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/shell-verkoopt-belang-in-amerikaans-zonne-energiebedrijf-a4944461",
   "pubDate": "Tue, 22 Dec 2026 15:20:21 +0100",
   "seen": "Tue, 22 Dec 2026 16:57:12 +0000",
@@ -10465,7 +10192,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/DpcVEXRbKgs0t4xrtQdt4MqBZaY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22152905/221226BUI_2040158791_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/22/senegal-krijgt-miljardenlening-van-het-imf-terwijl-een-politieke-crisis-ernstiger-wordt-a4944462",
   "pubDate": "Tue, 22 Dec 2026 18:50:35 +0100",
   "seen": "Tue, 22 Dec 2026 22:09:09 +0000",
@@ -10481,7 +10208,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/25hX_nRzEbnPBR3lS38Uoxp6Zok=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22155331/web-221226ECO_2040154303_Surveillance.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/goed-nieuws-voor-surveillanceliefhebbers-een-surveillancebot-stelde-een-dossier-over-mij-samen-a4944465",
   "pubDate": "Wed, 23 Dec 2026 07:00:00 +0100",
   "seen": "Wed, 23 Dec 2026 10:25:33 +0000",
@@ -10513,7 +10240,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/CFrMx9Og_MFWtiQE-P6o1yRqxVc=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/30165242/301226BIN_2039888388_WEB_ILLU_KAMA1_RGB.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/dit-worden-de-nieuwe-oudejaarstradities-van-nrc-lezers-a4944467",
   "pubDate": "Wed, 30 Dec 2026 19:46:00 +0100",
   "seen": "Wed, 30 Dec 2026 23:45:51 +0000",
@@ -10545,7 +10272,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/94gmESj-ewnf68HVZtFSQV12Bb8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28095505/281226ECO_2040165979_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/kan-het-nieuwe-toelatingsstelsel-de-wildgroei-aan-malafide-uitzendbureaus-terugdraaien-a4944469",
   "pubDate": "Mon, 28 Dec 2026 15:23:43 +0100",
   "seen": "Mon, 28 Dec 2026 22:42:05 +0000",
@@ -10593,7 +10320,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/SnmUjjNyQFwf8LHFxgc0_IkAq9c=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/c3ae4b3-Wereldzaken_Item.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/het-geopolitieke-jaar-de-grote-qa-show-a4944500",
   "pubDate": "Wed, 23 Dec 2026 05:00:00 +0100",
   "seen": "Wed, 23 Dec 2026 10:25:33 +0000",
@@ -10626,7 +10353,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/UXqFGaXb3HOpCmdgFfJK_zGLhng=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/23150219/231226VER_2040192330_ASML.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/de-match-act-bedreigt-asml-en-de-nederlandse-economie-china-zal-nog-meer-willen-innoveren-a4944511",
   "pubDate": "Wed, 23 Dec 2026 16:21:14 +0100",
   "seen": "Wed, 23 Dec 2026 17:57:15 +0000",
@@ -10738,7 +10465,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/KmSB_fXtKwdWWP3wTeOckWfNWpk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/23155539/231226ECO_2040170852_vestigingsklimaat_dragend.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/dreigt-in-navolging-van-boskalis-een-uittocht-zo-is-het-gesteld-met-het-nederlandse-ondernemingsklimaat-a4944536",
   "pubDate": "Wed, 23 Dec 2026 17:06:47 +0100",
   "seen": "Wed, 23 Dec 2026 17:57:15 +0000",
@@ -10770,7 +10497,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/DqmddzqvBLG3Xwnu2EjyCh_o-eM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/23152832/231226VER_2040204292_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/23/verenigde-staten-voeren-militaire-druk-op-cuba-op-geruchten-over-aanval-a4944542",
   "pubDate": "Wed, 23 Dec 2026 16:03:50 +0100",
   "seen": "Wed, 23 Dec 2026 23:13:27 +0000",
@@ -10914,7 +10641,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eMkTQ327J5dJmstIDsxCpamBaY0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28101211/281226BIN_2037051677_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/eigenaren-van-risicohonden-moeten-straks-verplicht-op-cursus-om-bijtincidenten-terug-te-dringen-een-hond-is-geen-disney-dier-a4944582",
   "pubDate": "Tue, 29 Dec 2026 11:24:40 +0100",
   "seen": "Tue, 29 Dec 2026 13:41:39 +0000",
@@ -10978,11 +10705,28 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eMWZTGbeQAXhL-thhM3C5FNpEyc=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/24102450/241226VER_2040227569_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/24/serious-request-haalt-recordbedrag-van-186-miljoen-euro-op-voor-kinderen-met-brandwonden-a4944589",
   "pubDate": "Thu, 24 Dec 2026 20:19:47 +0100",
   "seen": "Thu, 24 Dec 2026 23:35:06 +0000",
   "title": "Serious Request haalt recordbedrag van 18,6 miljoen euro op voor kinderen met brandwonden"
+ },
+ "http://www.nrc.nl/4944591": {
+  "categories": [
+   "Binnenland",
+   "Voorpagina"
+  ],
+  "description": "Het aantal brandweermeldingen met Oud en Nieuw bedroeg 2.400. Dat is 40 procent minder dan vorig jaar, zo blijkt uit een analyse door <b>NRC</b> van de P2000-meldingen op website 112-nu.nl. Wel was volgens burgemeesters sprake van veel extreem zwaar vuurwerk. Ook was er geweld tegen hulpverleners.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/VzpdTp_Bt1VsfPTJ5C934w97sGg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2027/01/01133408/010127BIN_2040192494_jaar13.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/sinds-jaarwisseling-van-2015-2016-was-het-aantal-brandweermeldingen-niet-zo-laag-voor-eerst-in-jaren-heb-ik-met-de-brandweer-gewoon-kunnen-dineren-a4944591",
+  "pubDate": "Fri, 01 Jan 2027 17:00:39 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "Eerste jaarwisseling met volledig vuurwerkverbod: 40 procent minder brandweermeldingen. 'Voor eerst in jaren heb ik gewoon kunnen dineren'"
  },
  "http://www.nrc.nl/4944593": {
   "categories": [
@@ -11026,7 +10770,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/6Zd4umDgMwaUVAC_bfl9rrlYcj0=/1280x/filters:no_upscale()/s3/static.nrc.nl/hpe/408f498-Copy%2520of%2520Copy%2520of%2520Smits.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/bitcoin-kent-een-somber-einde-van-het-jaar-door-zorgen-over-de-veiligheid-wat-is-er-aan-de-hand-a4944597",
   "pubDate": "Wed, 30 Dec 2026 10:44:02 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -11042,7 +10786,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/-82c13v4FNPL7KnY2dwb4teg7rk=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/24122733/241226BUI_2040230074_ind.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/24/rechter-gaat-tegen-eerdere-uitspraak-in-afschaffen-dwangsom-tegen-ind-is-toch-geoorloofd-a4944599",
   "pubDate": "Thu, 24 Dec 2026 15:06:06 +0100",
   "seen": "Thu, 24 Dec 2026 18:56:09 +0000",
@@ -11058,7 +10802,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/l3ZMmCObPWzoDmXdW6rW8OqcEq0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/24091310/251226BUI_2040226555_hasina1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/25/de-terugkeer-van-de-verdreven-premier-sheikh-hasina-is-voor-bangladesh-en-india-een-hoofdpijndossier-a4944603",
   "pubDate": "Fri, 25 Dec 2026 10:13:50 +0100",
   "seen": "Fri, 25 Dec 2026 14:52:59 +0000",
@@ -11106,7 +10850,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Hau-LEan5sv4ePNfIXMOFhUkqgs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/25111712/251226VER_2040247158_openlucht2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/25/openluchtmuseum-wil-geen-podium-bieden-voor-onverdraagzaamheid-en-weigert-receptie-forum-voor-democratie-a4944621",
   "pubDate": "Fri, 25 Dec 2026 13:12:54 +0100",
   "seen": "Fri, 25 Dec 2026 14:52:59 +0000",
@@ -11186,7 +10930,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/b5oOIkyHQZfFLyzW_3DSDF1g1eg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/26020551/ANP-579550932.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/26/twee-verdachten-gearresteerd-na-gijzeling-bij-tbs-kliniek-in-nijmegen-vier-gegijzelden-veilig-a4944640",
   "pubDate": "Sat, 26 Dec 2026 02:24:03 +0100",
   "seen": "Sat, 26 Dec 2026 07:27:00 +0000",
@@ -11330,7 +11074,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/ZyjuYOC5_Oe8E9tUas0Tzvo9D40=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28134522/281226BIN_2040280558_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/f1-vuurwerk-is-legaal-maar-niet-onschuldig-een-gegooide-grondbloem-landt-in-een-kraag-en-geeft-diepe-brandwonden-a4944675",
   "pubDate": "Mon, 28 Dec 2026 15:16:34 +0100",
   "seen": "Mon, 28 Dec 2026 22:42:05 +0000",
@@ -11362,7 +11106,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/zEKxeX25ILXQzYHJTZmAYAYNIE4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/27211608/271226VER_2040285432_Servie04.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/27/radomir-saicic-van-studentenlijst-hoogstwaarschijnlijk-nieuwe-president-van-servie-wint-met-ruim-tachtig-procent-van-de-stemmen-a4944683",
   "pubDate": "Sun, 27 Dec 2026 21:56:19 +0100",
   "seen": "Sun, 27 Dec 2026 22:57:21 +0000",
@@ -11378,7 +11122,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Vygi_2VRLmGEZgoZZBN41GjE3k8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28092027/VER_2040287123_chip.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/27/trump-weigert-exportwetten-voor-chips-te-ondertekenen-a4944684",
   "pubDate": "Mon, 28 Dec 2026 00:07:49 +0100",
   "seen": "Mon, 28 Dec 2026 11:51:57 +0000",
@@ -11426,11 +11170,11 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/MAxPTL-f2iFKCokUJ6BrP61ETmo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31011331/AFP_E3J88G9.jpg"
   },
-  "last": "Fri, 01 Jan 2027 02:52:24 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/amerikaanse-aanval-op-cuba-a4944703",
   "pubDate": "Mon, 28 Dec 2026 08:45:48 +0100",
   "seen": "Mon, 28 Dec 2026 11:51:57 +0000",
-  "title": "CNN: recente CIA-analyse spreekt beweringen Trump over gevaar Cubaanse drones tegen"
+  "title": "Cuba kan volgens Amerikaanse inlichtingen geen drones ontwikkelen zonder hulp van China"
  },
  "http://www.nrc.nl/4944712": {
   "categories": [
@@ -11442,7 +11186,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/JFmz5-7o2RZT-HEIsIjUx-Qw7Hg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28094950/517bd99e-751e-45ea-9f60-ce8fed194e6e.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/rusland-en-oekraine-raken-economisch-uitgeput-door-de-oorlog-a4944712",
   "pubDate": "Mon, 28 Dec 2026 10:04:09 +0100",
   "seen": "Mon, 28 Dec 2026 11:51:57 +0000",
@@ -11474,7 +11218,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/HSgCXjgFSJ7Uf2MvGm06MiWUkAE=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28120637/281226BUI_2040307299_4.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/voor-cuba-is-het-nu-of-nooit-klinkt-het-in-little-havana-het-is-nu-nodig-dat-mensen-de-straat-opgaan-a4944739",
   "pubDate": "Mon, 28 Dec 2026 17:04:03 +0100",
   "seen": "Tue, 29 Dec 2026 13:41:39 +0000",
@@ -11490,7 +11234,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oWdt0p48sqQQYXJ9QzVZ1kzrIZs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/23121626/281226BIN_2039167108_swolgen1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/liefhebber-sven-mocht-voor-2-500-euro-vuurwerk-kopen-voor-zijn-dorp-en-de-prijzen-zijn-gestoord-a4944748",
   "pubDate": "Mon, 28 Dec 2026 21:29:00 +0100",
   "seen": "Mon, 28 Dec 2026 22:42:05 +0000",
@@ -11506,7 +11250,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/AZVS7-WYa083ioxXNJb42JsElY8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28151011/281226BUI_2040305065_drone2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/28/waren-cubaanse-drones-een-bedreiging-voor-de-vs-het-ziet-er-allemaal-nogal-wat-provisorisch-uit-a4944755",
   "pubDate": "Mon, 28 Dec 2026 18:11:29 +0100",
   "seen": "Mon, 28 Dec 2026 22:42:05 +0000",
@@ -11522,7 +11266,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Xbj6OPWETrrEGfuo46c5KqTS5z0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28212056/281226BUI_2040305651_4.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/de-aanval-van-de-vs-op-cuba-legt-de-verdeeldheid-in-latijns-amerika-bloot-a4944761",
   "pubDate": "Tue, 29 Dec 2026 01:13:35 +0100",
   "seen": "Tue, 29 Dec 2026 04:42:10 +0000",
@@ -11538,7 +11282,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/HPPnCwVL92keT52gv1qdY1L-RAc=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29111706/311226ECO_2040299591_WEB_HP_ILLU_Recht_Telefoonnummer_Lynne-Brouwer.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/eens-gegeven-blijft-gegeven-vrouw-krijgt-haar-telefoonnummer-niet-terug-a4944764",
   "pubDate": "Tue, 29 Dec 2026 14:14:17 +0100",
   "seen": "Tue, 29 Dec 2026 13:41:39 +0000",
@@ -11554,7 +11298,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/adDDweMq_hchdF7vHyDnAaGik_c=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e9195f4-Roelants%252C%2520Carolien%25201280%2520x%2520768.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/de-kroonprins-heeft-zijn-buik-vol-van-trump-a4944765",
   "pubDate": "Tue, 29 Dec 2026 16:58:00 +0100",
   "seen": "Tue, 29 Dec 2026 21:19:25 +0000",
@@ -11570,7 +11314,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/wat-wil-trump-bereiken-met-zijn-aanval-op-cuba-a4944792",
   "pubDate": "Tue, 29 Dec 2026 05:00:00 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -11586,7 +11330,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/SRXf7wgVGqzZAtr3e6SgQjYAbD0=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29053501/ANP-578168777.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/democraten-willen-trump-snel-aan-banden-leggen-na-aanvallen-op-cuba-zodra-ze-meerderheid-in-congres-hebben-a4944793",
   "pubDate": "Tue, 29 Dec 2026 05:48:18 +0100",
   "seen": "Tue, 29 Dec 2026 13:41:39 +0000",
@@ -11607,6 +11351,22 @@
   "pubDate": "Tue, 29 Dec 2026 09:16:53 +0100",
   "seen": "Tue, 29 Dec 2026 13:41:39 +0000",
   "title": "Inlogproblemen bij meerdere banken, BNG meldt &#8216;security-incident&#8217;"
+ },
+ "http://www.nrc.nl/4944796": {
+  "categories": [
+   "Economie"
+  ],
+  "description": "<p>Ralf Heijkants (53) en Karlijn Juttmann (43) vormen een samengesteld gezin met vijf kinderen tussen de 7 en 17 jaar. Met daarnaast twee fulltime banen, twee huishoudens en de hobby’s van hunzelf en de kinderen, is het soms behoorlijk puzzelen met de tijd.</p>",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/EGSKqL-O3T_bJXL_yXgFlfsV8M4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29103912/010127ECO_2040339684_1.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/het-is-weleens-zoeken-maar-bowlen-is-altijd-een-succes-a4944796",
+  "pubDate": "Fri, 01 Jan 2027 14:57:00 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "&#8216;Het is weleens zoeken, maar bowlen is altijd een succes&#8217;"
  },
  "http://www.nrc.nl/4944798": {
   "categories": [
@@ -11634,7 +11394,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/wsMoyVNtk_2fET8MR2DXMlAmvd4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/30160137/301226BIN_2040320707_krystyna2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/oekraiense-vluchtelingen-vieren-nieuwjaar-met-traditionele-olivier-salade-en-hopen-op-weinig-knalvuurwerk-elke-keer-dat-onbestemde-gevoel-van-angst-als-je-de-ontploffing-hoort-a4944800",
   "pubDate": "Wed, 30 Dec 2026 18:09:55 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -11650,7 +11410,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/pHeFK6frJjBZsAJ9lGk_QqiNiO8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29142542/291226VER_2040340804_Cuba1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/cuba-zonder-stevig-plan-aanvallen-kan-riskant-zijn-weten-amerikanen-sinds-varkensbaai-fiasco-in-1961-a4944801",
   "pubDate": "Tue, 29 Dec 2026 18:58:02 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -11666,7 +11426,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/8dDAqz_PrQD998wLh9SN8W4rp_8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29122932/291226VER_2040340505_ndsm.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/amin-d-dacht-dat-hij-zijn-tijd-in-de-gevangenis-in-zaanstad-een-plekje-had-gegeven-maar-schoot-op-de-ndsm-kade-cipier-marcel-dood-a4944812",
   "pubDate": "Tue, 29 Dec 2026 13:31:27 +0100",
   "seen": "Tue, 29 Dec 2026 13:41:39 +0000",
@@ -11682,7 +11442,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/JRFdb-GF_0DYE6y7BSG7hhGsFd4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29140019/291226BIN_2039021876_3.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/bolle-jos-persoonlijk-maak-ik-me-drukker-om-mensensmokkel-of-kindermisbruik-a4944815",
   "pubDate": "Wed, 30 Dec 2026 13:46:41 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -11698,7 +11458,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/rWv0Pt2mnHQq0EDDRYxheJ8aiOs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29135144/291226VER_2040353464_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/om-zet-geen-strafrechtelijk-onderzoek-in-gang-tegen-wapenfabrikant-destinus-a4944820",
   "pubDate": "Tue, 29 Dec 2026 16:26:24 +0100",
   "seen": "Tue, 29 Dec 2026 21:19:25 +0000",
@@ -11762,7 +11522,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/_s_GFhv15XPq4UNCq8XN9gkoeTs=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29161314/301226BIN_2040356811_vuurwerk.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/aantal-meldingen-van-knallen-en-vuurwerkoverlast-op-de-meeste-plekken-flink-gedaald-a4944827",
   "pubDate": "Wed, 30 Dec 2026 11:20:27 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -11778,11 +11538,11 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/GPCZibbs6iasjEGsZMy7i7ohVVw=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31225513/010127WEE_2037872719_Harry-Potter.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2027/01/01/het-logo-van-het-harry-potter-toneelstuk-gestolen-we-halen-het-op-en-we-brengen-het-ook-weer-netjes-terug-a4944828",
   "pubDate": "Fri, 01 Jan 2027 01:46:45 +0100",
   "seen": "Fri, 01 Jan 2027 02:52:24 +0000",
-  "title": "Het logo van het Harry Potter-toneelstuk gestolen? 'We halen het op en we brengen het ook weer netjes terug'"
+  "title": "Even een logootje ‘lenen’: met Oudjaar trekken deze Friezen graag de aandacht met een goeie stunt"
  },
  "http://www.nrc.nl/4944830": {
   "categories": [
@@ -11794,7 +11554,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Iw-9Hx3CN9whljq9R0jSjCi_knA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29194351/291226BUI_2040352319_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/vs-verdedigen-aanval-op-cuba-bij-spoedzitting-veiligheidsraad-rusland-en-china-breken-lans-voor-internationaal-recht-a4944830",
   "pubDate": "Tue, 29 Dec 2026 19:57:29 +0100",
   "seen": "Tue, 29 Dec 2026 21:19:25 +0000",
@@ -11826,7 +11586,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/EdIUCNf7bRmS-ns8wyinBSN8d54=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31115139/010127ECO_2039912479_energy-farm.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/31/ai-en-de-energieprijzen-zullen-ook-in-2027-de-grootste-stimulans-en-het-grootste-risico-vormen-a4944835",
   "pubDate": "Thu, 31 Dec 2026 13:19:31 +0100",
   "seen": "Thu, 31 Dec 2026 15:27:18 +0000",
@@ -11842,7 +11602,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/zQ8hjtXVsitITNDzpiYkJtwy-iY=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/29183025/291226BIN_2040363754_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/29/mysterieuze-fluittoon-afkomstig-van-de-euromast-lijkt-na-ingreep-te-zijn-verdwenen-a4944843",
   "pubDate": "Tue, 29 Dec 2026 19:36:24 +0100",
   "seen": "Tue, 29 Dec 2026 21:19:25 +0000",
@@ -11858,7 +11618,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/oY0UF0ccQPpvBg3OrwE_XwL2fWs=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/bvhw/wp-content/blogs.dir/114/files/2019/07/gruyter-caroline-de-2019-01-c.png"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2027/01/01/geef-ons-een-koele-staat-a4944848",
   "pubDate": "Fri, 01 Jan 2027 11:59:00 +0100",
   "seen": "Fri, 01 Jan 2027 11:25:32 +0000",
@@ -11890,7 +11650,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/hoe-oekraiense-schrijvers-woorden-zoeken-voor-de-oorlog-a4944869",
   "pubDate": "Wed, 30 Dec 2026 05:00:00 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -11970,7 +11730,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/n0vOEzpqDm4qLX_Bjgrxgpd3-cQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/30105425/301226DEN_2040380869_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/aramis-project-rotterdamse-haven-na-uitspraak-rechter-opnieuw-vertraagd-maar-mag-wel-doorgaan-a4944890",
   "pubDate": "Wed, 30 Dec 2026 12:27:33 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -11986,7 +11746,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/qiH8ejMllOcwXICMZDfjvq33Los=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/30164619/311226ECO_2040386898_VerdwijnendeJuniorbanen.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2027/01/01/wordt-de-banenmarkt-de-nieuwe-huizenmarkt-alleen-goed-voor-wie-al-binnen-is-a4944892",
   "pubDate": "Fri, 01 Jan 2027 12:00:00 +0100",
   "seen": "Fri, 01 Jan 2027 11:25:32 +0000",
@@ -12018,7 +11778,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/EHEzRGTrNIohdSMMNh2v9QSVBVA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/30092127/301226BUI_2040376346_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/ethiopie-lijkt-zich-in-toenemende-mate-te-mengen-in-de-strijd-in-soedan-dreigt-een-regionale-oorlog-a4944899",
   "pubDate": "Wed, 30 Dec 2026 20:23:31 +0100",
   "seen": "Wed, 30 Dec 2026 23:45:51 +0000",
@@ -12066,7 +11826,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/lycrTJzlGzdfoXPCdd5o8cu9WHo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/30175831/301226BIN_2040383232_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/er-is-wel-iets-te-merken-van-vuurwerkcontroles-van-de-politie-aan-de-grens-maar-er-bestaan-ook-apps-die-bijhouden-waar-ze-zijn-a4944909",
   "pubDate": "Wed, 30 Dec 2026 18:24:36 +0100",
   "seen": "Wed, 30 Dec 2026 17:46:00 +0000",
@@ -12074,8 +11834,7 @@
  },
  "http://www.nrc.nl/4944914": {
   "categories": [
-   "Economie",
-   "Voorpagina"
+   "Economie"
   ],
   "description": "Sinds vorige week is de verkoop en het gebruik van AI-functies op de camerabrillen van Meta niet meer toegestaan in Nederland, dat nu het enige land ter wereld is met zo’n verbod. Hoe pakt dat in de praktijk uit?",
   "enclosure": {
@@ -12083,7 +11842,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/No1S4vpFvrnb5WH2VGth4Xurv3M=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/30121420/010127ECO_2040386723_meta.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/31/wat-zijn-de-praktische-gevolgen-van-het-verkoopverbod-op-de-meta-camerabrillen-a4944914",
   "pubDate": "Thu, 31 Dec 2026 15:43:21 +0100",
   "seen": "Thu, 31 Dec 2026 15:27:18 +0000",
@@ -12163,7 +11922,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/uirK-nTEKa64Ac_95VFKugsZ7Gg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31001442/ANP-375202806.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/30/ruim-3-000-kilo-vuurwerk-in-beslag-genomen-in-wateringen-op-geld-beluste-handelaar-speelde-met-leven-van-tientallen-mensen-a4944943",
   "pubDate": "Thu, 31 Dec 2026 00:18:50 +0100",
   "seen": "Wed, 30 Dec 2026 23:45:51 +0000",
@@ -12179,7 +11938,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Bm1hPQcwLx4K7xDOXncMo_q_UXI=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31081221/ANP-542001521_78328742.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/31/ook-asn-bank-haalt-diensten-offline-om-cyberdreiging-rekening-open-tijdelijk-niet-mogelijk-a4944957",
   "pubDate": "Thu, 31 Dec 2026 08:14:52 +0100",
   "seen": "Thu, 31 Dec 2026 15:27:18 +0000",
@@ -12201,6 +11960,55 @@
   "seen": "Thu, 31 Dec 2026 15:27:18 +0000",
   "title": "Trump voert toch nog heffing van 15 procent in op koper, prijs schiet omhoog"
  },
+ "http://www.nrc.nl/4944962": {
+  "categories": [
+   "Voorpagina"
+  ],
+  "description": "Sinds Eisenkots aantreden gaan de aanvallen op Gaza onverminderd door met tientallen doden tot gevolg, onder wie vrouwen en kinderen.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/xYGYeA4JVxothtAJIpBsoF1IjmM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2027/01/01140337/010127BUI_2040443093_gaza.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/midden-oosten-a4944962",
+  "pubDate": "Fri, 01 Jan 2027 15:23:09 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "Israëlische aanvallen op Gaza doden 18 Palestijnen, hoogste dodental op één dag sinds aantreden Eisenkot"
+ },
+ "http://www.nrc.nl/4944965": {
+  "categories": [
+   "Voorpagina"
+  ],
+  "description": "Het slechte weer bemoeilijkt de zoekacties. Zo kunnen helikopters door de hevige sneeuwval niet landen en zijn veel wegen geblokkeerd",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/BfayGE91xUN-3u3dAlNS_EgwCYM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2027/01/01185433/ANP-579896562-e1798828327156.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/extreem-weer-a4944965",
+  "pubDate": "Fri, 01 Jan 2027 19:35:33 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "Dodental door lawines in het Indiase deel van Kasjmir opgelopen tot boven de 70, slecht weer houdt aan"
+ },
+ "http://www.nrc.nl/4944971": {
+  "categories": [
+   "Buitenland",
+   "Voorpagina"
+  ],
+  "description": "China en Rusland waren hard in hun veroordeling van de Amerikaanse aanval op Cuba. Maar woorden in de VN-Veiligheidsraad zijn vrijblijvend.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/Cj2WLHrgfDPYbH8KA9Mj2MR69Ks=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31115109/010127BUI_2040420559_top.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/cuba-laat-zien-eens-te-meer-zien-hoeveel-ruimte-trump-xi-en-poetin-elkaar-geven-a4944971",
+  "pubDate": "Fri, 01 Jan 2027 13:00:00 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "Na de Amerikaanse aanval op Cuba blijkt eens te meer: Trump, Xi en Poetin begrijpen elkaars belangen uitstekend"
+ },
  "http://www.nrc.nl/4944978": {
   "categories": [
    "Binnenland"
@@ -12211,7 +12019,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/s7xYLN21N4j046M6g5S-sQbH5y4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31183513/010127BIN_2039342873_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/31/met-een-knal-het-jaar-uitzwaaien-het-geeft-een-enorme-kick-a4944978",
   "pubDate": "Thu, 31 Dec 2026 21:18:31 +0100",
   "seen": "Thu, 31 Dec 2026 21:56:50 +0000",
@@ -12235,7 +12043,8 @@
  },
  "http://www.nrc.nl/4944987": {
   "categories": [
-   "Buitenland"
+   "Buitenland",
+   "Voorpagina"
   ],
   "description": "De Britse premier ziet zich gedwongen publiekelijk te ontkennen dat hij zit te wachten op de dood van kat Larry, als Chief Mouser sinds 19 jaar een geliefde mascotte.",
   "enclosure": {
@@ -12243,11 +12052,11 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/Gb6BdMPLQZAZprmiXM1H9vK5KmQ=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31140138/311226BUI_2040422669_1.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/31/nee-andy-burnham-wil-echt-niet-dat-larry-the-cat-iets-overkomt-a4944987",
   "pubDate": "Thu, 31 Dec 2026 14:55:19 +0100",
   "seen": "Fri, 01 Jan 2027 11:25:32 +0000",
-  "title": "Nee, Andy Burnham wil echt niet dat Larry the Cat iets overkomt"
+  "title": "Nee, de Britse premier wil echt niet dat Larry the Cat iets overkomt"
  },
  "http://www.nrc.nl/4944994": {
   "categories": [
@@ -12259,7 +12068,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/_W7n4T84MFnSiWGBIV_q_aGohoM=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31161135/d3a1c6ca-91e9-482c-8c56-86a93846dbd0.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2027/01/01/de-nrc-server-als-een-klein-stukje-online-infrastructuur-dat-soeverein-weerbaar-en-open-is-a4944994",
   "pubDate": "Fri, 01 Jan 2027 12:00:00 +0100",
   "seen": "Fri, 01 Jan 2027 11:25:32 +0000",
@@ -12275,7 +12084,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/CVzFHB_jzdbrkwHjouia3L94ueE=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/31190203/311226BIN_2040426133_.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2026/12/31/data-van-sollicitanten-gestolen-bij-hack-van-ubeeo-cyberaanval-opgeeist-door-shinyhunters-a4944997",
   "pubDate": "Thu, 31 Dec 2026 19:50:25 +0100",
   "seen": "Thu, 31 Dec 2026 21:56:50 +0000",
@@ -12291,7 +12100,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/wdSohPYifML8EnF0Z__A33zjKWc=/1280x/filters:no_upscale()/s3/static.nrc.nl/hpe/47d174c-010127BIN_2040355461_4.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2027/01/01/legaal-knallen-in-duitsland-vuurwerktoeristen-gaan-de-grens-over-a4945012",
   "pubDate": "Fri, 01 Jan 2027 05:21:45 +0100",
   "seen": "Fri, 01 Jan 2027 11:25:32 +0000",
@@ -12307,7 +12116,7 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/eMDATulQv5IT1_XDgK9j9Kgqoko=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/6c04cea-Haagse%2520Zaken%2520-%2520Banner_2.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2027/01/01/herhaling-wat-kan-het-minderheidskabinet-leren-van-scandinavie-a4945017",
   "pubDate": "Fri, 01 Jan 2027 05:30:00 +0100",
   "seen": "Fri, 01 Jan 2027 11:25:32 +0000",
@@ -12323,10 +12132,27 @@
    "type": "image/jpeg",
    "url": "https://images.nrc.nl/q23zUXo2gVK9jojvAd3dh6Bz-70=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2027/01/01105828/010127ECO_2040439203_rabo.jpg"
   },
-  "last": "Fri, 01 Jan 2027 11:25:32 +0000",
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
   "link": "https://www.nrc.nl/nieuws/2027/01/01/nu-ook-rabobank-getroffen-door-cyberincident-a4945024",
   "pubDate": "Fri, 01 Jan 2027 11:25:25 +0100",
   "seen": "Fri, 01 Jan 2027 11:25:32 +0000",
   "title": "Nu ook Rabobank getroffen door cyberincident"
+ },
+ "http://www.nrc.nl/4945034": {
+  "categories": [
+   "Economie",
+   "Voorpagina"
+  ],
+  "description": "Na cyberveiligheidsproblemen bij kleinere financiële instellingen is Rabobank aan de beurt. Het is de eerste grote bank die klanten nee moet verkopen tijdens een recente golf van aanvallen. Experts hadden al voor spannende feestdagen gewaarschuwd.",
+  "enclosure": {
+   "length": "0",
+   "type": "image/jpeg",
+   "url": "https://images.nrc.nl/jOyqGgACcQ_qo0j8os6gNQLVDmo=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2027/01/01151337/010127ECO_2040439844_rabo2.jpg"
+  },
+  "last": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "link": "https://www.nrc.nl/nieuws/2027/01/01/ook-klanten-rabobank-hebben-last-van-cyberaanvallen-wat-is-er-aan-de-hand-a4945034",
+  "pubDate": "Fri, 01 Jan 2027 15:44:56 +0100",
+  "seen": "Fri, 01 Jan 2027 20:02:20 +0000",
+  "title": "Ook klanten Rabobank hebben last van cyberaanvallen: wat is er aan de hand?"
  }
 }
